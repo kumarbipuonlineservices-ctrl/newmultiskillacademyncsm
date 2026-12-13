@@ -1,0 +1,2287 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>New Multi Skills Academy | Authorized NCSM Study Center - Nala, Jamtara</title>
+  <meta name="description" content="New Multi Skills Academy in Nala, Jamtara, Jharkhand - Authorized Study Center of NCSM (National Computer Saksharta Mission), An ISO 9001:2008 Certified Organization. Skills for success, pathway to career." />
+  
+  <!-- Google Fonts: Inter & Plus Jakarta Sans & Great Vibes for NCSM script -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome for crisp UI icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+            script: ['Great Vibes', 'cursive'],
+          },
+          colors: {
+            academy: {
+              blue: '#0A2463',
+              royal: '#1E3A8A',
+              bright: '#1D4ED8',
+              gold: '#F59E0B',
+              amber: '#FACC15',
+            },
+            ncsm: {
+              maroon: '#630D16',
+              crimson: '#8B1522',
+              yellow: '#FFF200',
+              sky: '#0EA5E9',
+            }
+          },
+          animation: {
+            'float': 'float 6s ease-in-out infinite',
+            'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            'shimmer': 'shimmer 2.5s linear infinite',
+          },
+          keyframes: {
+            float: {
+              '0%, 100%': { transform: 'translateY(0px)' },
+              '50%': { transform: 'translateY(-12px)' },
+            },
+            shimmer: {
+              '0%': { backgroundPosition: '-200% 0' },
+              '100%': { backgroundPosition: '200% 0' },
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Custom styling for smooth 3D tilt, glassmorphism, and dynamic gradients */
+    .hero-bg {
+      background: radial-gradient(circle at 15% 20%, rgba(29, 78, 216, 0.45) 0%, transparent 45%),
+                  radial-gradient(circle at 85% 80%, rgba(245, 158, 11, 0.22) 0%, transparent 45%),
+                  linear-gradient(135deg, #06143A 0%, #0A2463 50%, #112D75 100%);
+    }
+    .glass-card {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+    }
+    .gold-gradient-text {
+      background: linear-gradient(90deg, #FDE047, #F59E0B, #FEF08A);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .tilt-card {
+      transition: transform 0.25s ease-out, box-shadow 0.25s ease-out;
+      transform-style: preserve-3d;
+    }
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f1f5f9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #1e3a8a;
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-amber-400 selection:text-slate-900 overflow-x-hidden">
+
+  <!-- =====================================================================
+       1. TOP AFFILIATION, NOTICE TICKER & PORTAL QUICK-ACCESS BAR
+       ===================================================================== -->
+  <div class="bg-gradient-to-r from-[#580B13] via-[#7A121D] to-[#0A2463] text-white text-xs sm:text-sm py-2 px-4 border-b border-amber-400/30">
+    <div class="max-w-7xl mx-auto flex flex-col lg:flex-row items-center justify-between gap-2">
+      <!-- NCSM Affiliation Notice -->
+      <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2 text-center lg:text-left">
+        <span class="inline-flex items-center gap-1.5 bg-amber-400 text-slate-950 font-extrabold px-2.5 py-0.5 rounded-full text-[11px] uppercase tracking-wider shadow-sm">
+          <i class="fa-solid fa-certificate text-red-700"></i> ISO 9001:2008
+        </span>
+        <span class="font-medium text-amber-100">
+          Authorized Study Center: <strong class="text-white">NCSM - National Computer Saksharta Mission</strong>
+        </span>
+      </div>
+
+      <!-- Direct Portal Buttons & Contact Numbers -->
+      <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-3 text-xs">
+        <button type="button" onclick="openPortal('student')" class="inline-flex items-center gap-1.5 bg-white/15 hover:bg-amber-400 hover:text-slate-950 text-white font-bold px-2.5 py-1 rounded-full transition">
+          <i class="fa-solid fa-user-graduate text-amber-300"></i> Student Login
+        </button>
+        <button type="button" onclick="openPortal('employee')" class="inline-flex items-center gap-1.5 bg-white/15 hover:bg-amber-400 hover:text-slate-950 text-white font-bold px-2.5 py-1 rounded-full transition">
+          <i class="fa-solid fa-chalkboard-user text-sky-300"></i> Employee Login
+        </button>
+        <button type="button" onclick="openPortal('admin')" class="inline-flex items-center gap-1.5 bg-amber-400/20 border border-amber-400/50 hover:bg-amber-400 hover:text-slate-950 text-amber-200 font-bold px-2.5 py-1 rounded-full transition">
+          <i class="fa-solid fa-user-shield text-amber-300"></i> Admin Login
+        </button>
+        <span class="hidden sm:inline text-white/30">|</span>
+        <a href="tel:+917461017429" class="hover:text-amber-300 transition font-semibold flex items-center gap-1">
+          <i class="fa-solid fa-phone text-amber-400"></i> 7461017429
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Live Notice Ticker (Updated dynamically by Admin Portal) -->
+  <div class="bg-amber-50 border-b border-amber-200/80 py-2 px-4">
+    <div class="max-w-7xl mx-auto flex items-center gap-3 overflow-hidden text-xs sm:text-sm">
+      <span class="bg-academy-blue text-amber-300 font-extrabold px-2.5 py-0.5 rounded-md text-[11px] uppercase tracking-wider flex-shrink-0 flex items-center gap-1">
+        <i class="fa-solid fa-bullhorn"></i> Notice
+      </span>
+      <p id="live-notice-text" class="font-semibold text-slate-800 truncate">
+        Admissions Open for 2026-27 Session (ADCA, DCA, Tally Prime with GST, DTP, Beautician &amp; Makeup Artistry) at Nala, Jamtara!
+      </p>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       2. STICKY MAIN NAVIGATION BAR (EXACT LOGO POSITION 1)
+       ===================================================================== -->
+  <header id="navbar" class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        
+        <!-- Logo Position 1: Exact Circular Emblem (Cropped cleanly from 1000003241_2.jpg) -->
+        <a href="#home" class="flex items-center gap-3 group focus:outline-none">
+          <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-full overflow-hidden flex-shrink-0 border-2 border-amber-400 shadow-md transition-transform duration-300 group-hover:scale-105 bg-white">
+            <img src="1000003241_2.jpg" alt="New Multi Skills Academy Official Logo"
+                 class="w-full h-full object-cover object-center scale-[1.85]"
+                 onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');" />
+            <!-- High-Precision Vector Fallback if local image path is unavailable -->
+            <svg viewBox="0 0 300 300" class="hidden w-full h-full" role="img" aria-label="New Multi Skills Academy Logo">
+              <circle cx="150" cy="150" r="146" fill="url(#nmsaBlueRing)" />
+              <circle cx="150" cy="150" r="136" fill="url(#nmsaGoldRing)" />
+              <circle cx="150" cy="150" r="127" fill="url(#nmsaInnerBg)" />
+              <text x="184" y="102" text-anchor="middle" font-family="Inter, sans-serif" font-weight="900" font-size="22" fill="#0F172A">NEW MULTI</text>
+              <rect x="44" y="104" width="68" height="68" rx="14" fill="url(#nmsaTextBlue)" />
+              <text x="78" y="160" text-anchor="middle" font-family="Inter, sans-serif" font-weight="900" font-size="66" fill="#FFFFFF">S</text>
+              <text x="190" y="162" text-anchor="middle" font-family="Inter, sans-serif" font-weight="900" font-size="56" fill="url(#nmsaTextBlue)">kills</text>
+              <text x="150" y="193" text-anchor="middle" font-family="Inter, sans-serif" font-weight="900" font-size="21" fill="#0F172A" letter-spacing="4">ACADEMY</text>
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-display font-extrabold text-base sm:text-xl text-academy-blue leading-tight tracking-tight">
+              NEW MULTI <span class="text-amber-600">SKILLS</span> ACADEMY
+            </span>
+            <span class="text-[11px] sm:text-xs font-semibold text-slate-500 flex items-center gap-1">
+              <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+              Authorized NCSM Center • Nala, Jamtara
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden xl:flex items-center gap-6 font-semibold text-sm text-slate-700">
+          <a href="#home" class="hover:text-academy-bright transition py-2">Home</a>
+          <a href="#ncsm-affiliation" class="hover:text-academy-bright transition py-2">NCSM Affiliation</a>
+          <a href="#courses" class="hover:text-academy-bright transition py-2">Courses</a>
+          <a href="#gallery" class="hover:text-academy-bright transition py-2">Events Gallery</a>
+          <a href="#portals" class="hover:text-academy-bright transition py-2">Login Portals</a>
+          <a href="#admission" class="hover:text-academy-bright transition py-2">Admission</a>
+        </nav>
+
+        <!-- Action Buttons & Portals Dropdown -->
+        <div class="hidden sm:flex items-center gap-2.5">
+          <!-- Portals Dropdown -->
+          <div class="relative group">
+            <button type="button" class="inline-flex items-center gap-2 bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-sm px-4 py-2.5 rounded-full border border-slate-300 transition">
+              <i class="fa-solid fa-lock text-academy-blue"></i>
+              <span>Portals</span>
+              <i class="fa-solid fa-chevron-down text-[10px]"></i>
+            </button>
+            <div class="absolute right-0 mt-2 w-56 bg-white rounded-2xl shadow-xl border border-slate-200 py-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+              <button type="button" onclick="openPortal('student')" class="w-full text-left px-4 py-2.5 hover:bg-blue-50 flex items-center gap-3 text-sm font-semibold text-slate-700">
+                <span class="w-8 h-8 rounded-lg bg-blue-100 text-academy-blue flex items-center justify-center"><i class="fa-solid fa-user-graduate"></i></span>
+                <div>
+                  <p class="font-bold text-slate-900">Student Login</p>
+                  <p class="text-[11px] text-slate-500">Marks, Fees &amp; Certificate</p>
+                </div>
+              </button>
+              <button type="button" onclick="openPortal('employee')" class="w-full text-left px-4 py-2.5 hover:bg-emerald-50 flex items-center gap-3 text-sm font-semibold text-slate-700">
+                <span class="w-8 h-8 rounded-lg bg-emerald-100 text-emerald-700 flex items-center justify-center"><i class="fa-solid fa-chalkboard-user"></i></span>
+                <div>
+                  <p class="font-bold text-slate-900">Employee Login</p>
+                  <p class="text-[11px] text-slate-500">Faculty &amp; Attendance</p>
+                </div>
+              </button>
+              <button type="button" onclick="openPortal('admin')" class="w-full text-left px-4 py-2.5 hover:bg-amber-50 flex items-center gap-3 text-sm font-semibold text-slate-700">
+                <span class="w-8 h-8 rounded-lg bg-amber-100 text-amber-700 flex items-center justify-center"><i class="fa-solid fa-user-shield"></i></span>
+                <div>
+                  <p class="font-bold text-slate-900">Admin Login</p>
+                  <p class="text-[11px] text-slate-500">Manage Academy &amp; Gallery</p>
+                </div>
+              </button>
+            </div>
+          </div>
+
+          <a href="#admission" class="inline-flex items-center gap-2 bg-gradient-to-r from-academy-blue to-academy-bright hover:from-academy-royal hover:to-blue-600 text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5">
+            <span>Enroll Now</span>
+            <i class="fa-solid fa-arrow-right text-amber-300"></i>
+          </a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" class="xl:hidden p-2.5 rounded-xl text-slate-700 hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-academy-blue">
+          <i class="fa-solid fa-bars text-xl"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobile-menu" class="hidden xl:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-5 space-y-2 shadow-xl">
+      <a href="#home" class="mobile-link block px-4 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-blue-50 hover:text-academy-blue">Home</a>
+      <a href="#ncsm-affiliation" class="mobile-link block px-4 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-blue-50 hover:text-academy-blue">NCSM Affiliation</a>
+      <a href="#courses" class="mobile-link block px-4 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-blue-50 hover:text-academy-blue">Job-Oriented Courses</a>
+      <a href="#gallery" class="mobile-link block px-4 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-blue-50 hover:text-academy-blue">Events &amp; Convocation Gallery</a>
+      <a href="#portals" class="mobile-link block px-4 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-blue-50 hover:text-academy-blue">Student / Employee / Admin Portals</a>
+      <a href="#admission" class="mobile-link block px-4 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-blue-50 hover:text-academy-blue">Online Admission</a>
+      <div class="grid grid-cols-3 gap-2 pt-2">
+        <button type="button" onclick="openPortal('student')" class="mobile-link bg-blue-50 text-academy-blue font-bold text-xs py-2.5 rounded-xl text-center">Student Login</button>
+        <button type="button" onclick="openPortal('employee')" class="mobile-link bg-emerald-50 text-emerald-700 font-bold text-xs py-2.5 rounded-xl text-center">Employee Login</button>
+        <button type="button" onclick="openPortal('admin')" class="mobile-link bg-amber-50 text-amber-800 font-bold text-xs py-2.5 rounded-xl text-center">Admin Login</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       3. DYNAMIC HERO SECTION (EXACT LOGO POSITION 2 + NCSM TRUST BADGE)
+       ===================================================================== -->
+  <svg class="hidden" aria-hidden="true">
+    <defs>
+      <!-- Blue Ring Gradient -->
+      <linearGradient id="nmsaBlueRing" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#0052D4" />
+        <stop offset="50%" stop-color="#1E3A8A" />
+        <stop offset="100%" stop-color="#091E5A" />
+      </linearGradient>
+      <!-- Gold Ring Gradient -->
+      <linearGradient id="nmsaGoldRing" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#FACC15" />
+        <stop offset="45%" stop-color="#F59E0B" />
+        <stop offset="75%" stop-color="#FEF08A" />
+        <stop offset="100%" stop-color="#D97706" />
+      </linearGradient>
+      <!-- Inner Radial White Glow -->
+      <radialGradient id="nmsaInnerBg" cx="50%" cy="50%" r="50%">
+        <stop offset="72%" stop-color="#FFFFFF" />
+        <stop offset="94%" stop-color="#E2E8F0" />
+        <stop offset="100%" stop-color="#CBD5E1" />
+      </radialGradient>
+      <!-- Text Blue Gradient -->
+      <linearGradient id="nmsaTextBlue" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" stop-color="#1D4ED8" />
+        <stop offset="50%" stop-color="#1E3A8A" />
+        <stop offset="100%" stop-color="#0A194E" />
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <!-- =====================================================================
+       1. TOP AFFILIATION & CONTACT ANNOUNCEMENT BAR
+       ===================================================================== -->
+  <div class="bg-gradient-to-r from-[#580B13] via-[#7A121D] to-[#0A2463] text-white text-xs sm:text-sm py-2 px-4 border-b border-amber-400/30">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-2">
+      <!-- NCSM Affiliation Notice -->
+      <div class="flex items-center gap-2 text-center md:text-left">
+        <span class="inline-flex items-center gap-1.5 bg-amber-400 text-slate-950 font-extrabold px-2.5 py-0.5 rounded-full text-[11px] uppercase tracking-wider shadow-sm">
+          <i class="fa-solid fa-certificate text-red-700"></i> ISO 9001:2008
+        </span>
+        <span class="font-medium text-amber-100">
+          Authorized Study Center: <strong class="text-white">NCSM - National Computer Saksharta Mission</strong>
+        </span>
+      </div>
+
+      <!-- Location & Direct Phone Numbers -->
+      <div class="flex flex-wrap items-center justify-center gap-3 sm:gap-5 text-xs">
+        <span class="flex items-center gap-1.5 text-slate-200">
+          <i class="fa-solid fa-location-dot text-amber-400"></i>
+          <span>Nala, Jamtara, Jharkhand</span>
+        </span>
+        <span class="hidden sm:inline text-white/30">|</span>
+        <div class="flex items-center gap-3 font-semibold">
+          <a href="tel:+917461017429" class="hover:text-amber-300 transition flex items-center gap-1">
+            <i class="fa-solid fa-phone text-amber-400"></i> 7461017429
+          </a>
+          <span class="text-white/40">|</span>
+          <a href="tel:+918116467185" class="hover:text-amber-300 transition flex items-center gap-1">
+            <i class="fa-solid fa-phone text-amber-400"></i> 8116467185
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       2. STICKY MAIN NAVIGATION BAR (POSITION 1 FOR ACADEMY LOGO)
+       ===================================================================== -->
+  <header id="navbar" class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        
+        <!-- Logo Position 1: Top-Left Sticky Navbar -->
+        <a href="#home" class="flex items-center gap-3 group focus:outline-none">
+          <div class="w-14 h-14 sm:w-16 sm:h-16 flex-shrink-0 transition-transform duration-300 group-hover:scale-105 drop-shadow-md">
+            <!-- Compact High-Precision SVG Emblem for Navbar -->
+            <svg viewBox="0 0 300 300" class="w-full h-full" role="img" aria-label="New Multi Skills Academy Logo">
+              <circle cx="150" cy="150" r="146" fill="url(#nmsaBlueRing)" />
+              <circle cx="150" cy="150" r="136" fill="url(#nmsaGoldRing)" />
+              <circle cx="150" cy="150" r="127" fill="url(#nmsaInnerBg)" />
+              
+              <!-- Graduation Cap -->
+              <g transform="translate(26, 46) rotate(-14)">
+                <polygon points="48,10 105,28 48,46 -9,28" fill="url(#nmsaBlueRing)" stroke="#FACC15" stroke-width="2"/>
+                <path d="M16,35 L16,55 C16,63 80,63 80,55 L80,35" fill="#0F297A" stroke="#FACC15" stroke-width="2"/>
+                <line x1="8" y1="32" x2="4" y2="68" stroke="#F59E0B" stroke-width="3.5" stroke-linecap="round"/>
+                <circle cx="4" cy="70" r="4.5" fill="#FACC15"/>
+              </g>
+
+              <!-- NEW MULTI -->
+              <text x="184" y="102" text-anchor="middle" font-family="Inter, sans-serif" font-weight="900" font-size="22" fill="#0F172A" letter-spacing="0.5">NEW MULTI</text>
+              
+              <!-- Stylized S Box + Skills -->
+              <rect x="44" y="104" width="68" height="68" rx="14" fill="url(#nmsaTextBlue)" />
+              <path d="M32,148 C50,168 85,172 115,160 C82,165 55,158 42,140 Z" fill="url(#nmsaGoldRing)" />
+              <text x="78" y="160" text-anchor="middle" font-family="Inter, sans-serif" font-weight="900" font-size="66" fill="#FFFFFF">S</text>
+              <text x="190" y="162" text-anchor="middle" font-family="Inter, sans-serif" font-weight="900" font-size="56" fill="url(#nmsaTextBlue)" letter-spacing="-1">kills</text>
+              
+              <!-- ACADEMY -->
+              <line x1="42" y1="186" x2="74" y2="186" stroke="#F59E0B" stroke-width="3.5" stroke-linecap="round"/>
+              <text x="150" y="193" text-anchor="middle" font-family="Inter, sans-serif" font-weight="900" font-size="21" fill="#0F172A" letter-spacing="4">ACADEMY</text>
+              <line x1="226" y1="186" x2="258" y2="186" stroke="#F59E0B" stroke-width="3.5" stroke-linecap="round"/>
+
+              <!-- Tagline Pill -->
+              <rect x="46" y="201" width="208" height="22" rx="11" fill="#0A2463" stroke="#F59E0B" stroke-width="2"/>
+              <text x="150" y="216" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="10.5" fill="#FFFFFF">Skills for success, pathway to career</text>
+
+              <!-- Location & Star -->
+              <text x="150" y="238" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="12" fill="#0F172A">Nala, Jamtara</text>
+              <polygon points="150,246 153,253 160,253 154,257 156,264 150,260 144,264 146,257 140,253 147,253" fill="#F59E0B"/>
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-display font-extrabold text-base sm:text-xl text-academy-blue leading-tight tracking-tight">
+              NEW MULTI <span class="text-amber-600">SKILLS</span> ACADEMY
+            </span>
+            <span class="text-[11px] sm:text-xs font-semibold text-slate-500 flex items-center gap-1">
+              <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+              Authorized NCSM Center • Nala, Jamtara
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-7 font-semibold text-sm text-slate-700">
+          <a href="#home" class="hover:text-academy-bright transition py-2">Home</a>
+          <a href="#ncsm-affiliation" class="hover:text-academy-bright transition py-2">About &amp; NCSM</a>
+          <a href="#courses" class="hover:text-academy-bright transition py-2">Courses</a>
+          <a href="#why-us" class="hover:text-academy-bright transition py-2">Why Choose Us</a>
+          <a href="#admission" class="hover:text-academy-bright transition py-2">Admission</a>
+          <a href="#contact" class="hover:text-academy-bright transition py-2">Contact</a>
+        </nav>
+
+        <!-- Action Buttons -->
+        <div class="hidden sm:flex items-center gap-3">
+          <a href="#admission" class="inline-flex items-center gap-2 bg-gradient-to-r from-academy-blue to-academy-bright hover:from-academy-royal hover:to-blue-600 text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5">
+            <span>Enroll Now</span>
+            <i class="fa-solid fa-arrow-right text-amber-300"></i>
+          </a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-xl text-slate-700 hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-academy-blue">
+          <i class="fa-solid fa-bars text-xl"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-5 space-y-2 shadow-xl">
+      <a href="#home" class="mobile-link block px-4 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-blue-50 hover:text-academy-blue">Home</a>
+      <a href="#ncsm-affiliation" class="mobile-link block px-4 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-blue-50 hover:text-academy-blue">About &amp; NCSM Affiliation</a>
+      <a href="#courses" class="mobile-link block px-4 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-blue-50 hover:text-academy-blue">Job-Oriented Courses</a>
+      <a href="#why-us" class="mobile-link block px-4 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-blue-50 hover:text-academy-blue">Why Choose Us</a>
+      <a href="#admission" class="mobile-link block px-4 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-blue-50 hover:text-academy-blue">Online Admission</a>
+      <a href="#contact" class="mobile-link block px-4 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-blue-50 hover:text-academy-blue">Contact &amp; Location</a>
+      <div class="pt-2">
+        <a href="#admission" class="mobile-link block text-center w-full bg-gradient-to-r from-amber-500 to-amber-400 text-slate-950 font-extrabold py-3 rounded-xl shadow">
+          Apply for Admission 2026
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       3. DYNAMIC HERO SECTION (POSITION 2 FOR EMBLEM + NCSM TRUST BADGE)
+       ===================================================================== -->
+  <section id="home" class="hero-bg relative text-white pt-12 pb-20 lg:pt-20 lg:pb-28 overflow-hidden">
+    <!-- Decorative Animated Background Orbs -->
+    <div class="absolute top-10 left-10 w-72 h-72 bg-blue-500/20 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute bottom-10 right-10 w-80 h-80 bg-amber-400/15 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Left Hero Copy (7 Columns) -->
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+          <!-- NCSM Trust Pill Badge -->
+          <div class="inline-flex flex-wrap items-center justify-center lg:justify-start gap-2 bg-white/10 border border-amber-400/40 backdrop-blur-md px-4 py-2 rounded-full text-xs sm:text-sm">
+            <span class="bg-amber-400 text-slate-950 font-extrabold px-2.5 py-0.5 rounded-full text-[11px]">NCSM AFFILIATED</span>
+            <span class="text-amber-100 font-medium">National Computer Saksharta Mission • ISO 9001:2008</span>
+          </div>
+
+          <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-6xl leading-[1.12] tracking-tight">
+            Empowering Youth with <br class="hidden sm:inline" />
+            <span class="gold-gradient-text">Digital &amp; Career Skills</span>
+          </h1>
+
+          <p class="text-lg sm:text-xl font-semibold text-amber-300 tracking-wide">
+            “Skills for success, pathway to career”
+          </p>
+
+          <p class="text-slate-200 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+            Welcome to <strong class="text-white">New Multi Skills Academy</strong>, Nala, Jamtara’s premier computer &amp; vocational training institute. Gain nationally recognized <strong class="text-amber-300">NCSM</strong> certifications with 100% practical lab training.
+          </p>
+
+          <!-- Primary CTA Buttons -->
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+            <a href="#courses" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-gradient-to-r from-amber-400 to-amber-500 hover:from-amber-300 hover:to-amber-400 text-slate-950 font-extrabold px-7 py-4 rounded-2xl shadow-lg shadow-amber-500/25 transition-all transform hover:-translate-y-0.5 text-base">
+              <i class="fa-solid fa-graduation-cap"></i>
+              <span>Explore Courses</span>
+            </a>
+            <a href="#admission" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-white/10 hover:bg-white/20 border border-white/30 text-white font-bold px-7 py-4 rounded-2xl backdrop-blur-md transition-all text-base">
+              <i class="fa-solid fa-file-signature text-amber-400"></i>
+              <span>Apply for Admission</span>
+            </a>
+          </div>
+
+          <!-- Quick Contact Strip -->
+          <div class="pt-4 flex flex-wrap items-center justify-center lg:justify-start gap-4 sm:gap-6 text-sm text-slate-300">
+            <a href="tel:+917461017429" class="flex items-center gap-2 hover:text-amber-300 transition">
+              <span class="w-8 h-8 rounded-full bg-amber-400/20 text-amber-300 flex items-center justify-center">
+                <i class="fa-solid fa-phone-volume"></i>
+              </span>
+              <span class="font-bold text-white">7461017429</span>
+            </a>
+            <a href="tel:+918116467185" class="flex items-center gap-2 hover:text-amber-300 transition">
+              <span class="w-8 h-8 rounded-full bg-amber-400/20 text-amber-300 flex items-center justify-center">
+                <i class="fa-solid fa-mobile-screen-button"></i>
+              </span>
+              <span class="font-bold text-white">8116467185</span>
+            </a>
+            <span class="flex items-center gap-2">
+              <span class="w-8 h-8 rounded-full bg-sky-400/20 text-sky-300 flex items-center justify-center">
+                <i class="fa-solid fa-map-pin"></i>
+              </span>
+              <span>Nala, Jamtara (Jharkhand)</span>
+            </span>
+          </div>
+        </div>
+
+        <!-- Right Hero Centerpiece: 3D Interactive Academy Emblem + NCSM Card (5 Columns) -->
+        <div class="lg:col-span-5 flex flex-col items-center">
+          <div id="hero-tilt-card" class="tilt-card glass-card rounded-3xl p-6 sm:p-8 shadow-2xl max-w-md w-full relative overflow-hidden">
+            <!-- Top Ribbon inside Card -->
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-[11px] font-bold uppercase tracking-widest text-amber-300 bg-amber-400/15 px-3 py-1 rounded-full border border-amber-400/30">
+                Official Emblem
+              </span>
+              <span class="text-[11px] font-bold text-emerald-300 flex items-center gap-1.5">
+                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span> Admissions Open
+              </span>
+            </div>
+
+            <!-- Full-Detail Master SVG Emblem of New Multi Skills Academy -->
+            <div class="w-60 h-60 sm:w-68 sm:h-68 mx-auto my-2 animate-float drop-shadow-[0_18px_30px_rgba(0,0,0,0.45)]">
+              <svg viewBox="0 0 360 360" class="w-full h-full" role="img" aria-label="New Multi Skills Academy Complete Circular Emblem">
+                <!-- Outer Royal Blue & Gold Metallic Rings -->
+                <circle cx="180" cy="180" r="175" fill="url(#nmsaBlueRing)" />
+                <circle cx="180" cy="180" r="164" fill="url(#nmsaGoldRing)" />
+                <circle cx="180" cy="180" r="153" fill="url(#nmsaInnerBg)" />
+                
+                <!-- Subtle Inner Shadow Ring -->
+                <circle cx="180" cy="180" r="151" fill="none" stroke="#94A3B8" stroke-width="1" opacity="0.5"/>
+
+                <!-- Graduation Cap perched on top-left of Skills -->
+                <g transform="translate(36, 56) rotate(-15)">
+                  <!-- Mortarboard Top -->
+                  <polygon points="56,8 124,30 56,52 -12,30" fill="url(#nmsaBlueRing)" stroke="#FACC15" stroke-width="2.5" stroke-linejoin="round"/>
+                  <polygon points="56,12 114,30 56,48 -2,30" fill="none" stroke="#60A5FA" stroke-width="1" opacity="0.6"/>
+                  <!-- Cap Skull Base -->
+                  <path d="M20,39 L20,62 C20,72 92,72 92,62 L92,39" fill="#0B236B" stroke="#FACC15" stroke-width="2.5"/>
+                  <!-- Gold Tassel -->
+                  <circle cx="56" cy="30" r="3.5" fill="#FACC15"/>
+                  <path d="M56,30 L10,36 L5,78" fill="none" stroke="#F59E0B" stroke-width="3.5" stroke-linecap="round"/>
+                  <path d="M5,76 L0,90 L10,90 Z" fill="#FACC15" stroke="#D97706" stroke-width="1"/>
+                </g>
+
+                <!-- "NEW MULTI" Header Text -->
+                <text x="224" y="124" text-anchor="middle" font-family="Inter, sans-serif" font-weight="900" font-size="25" fill="#0F172A" letter-spacing="0.8">NEW MULTI</text>
+
+                <!-- Stylized Blue Square Box with Bold White 'S' & Gold Swoosh -->
+                <g>
+                  <rect x="52" y="128" width="84" height="82" rx="16" fill="url(#nmsaTextBlue)" />
+        <!-- Right Hero Centerpiece: 3D Interactive Exact Academy Emblem Card (5 Columns) -->
+        <div class="lg:col-span-5 flex flex-col items-center">
+          <div id="hero-tilt-card" class="tilt-card glass-card rounded-3xl p-6 sm:p-8 shadow-2xl max-w-md w-full relative overflow-hidden">
+            <!-- Top Ribbon inside Card -->
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-[11px] font-bold uppercase tracking-widest text-amber-300 bg-amber-400/15 px-3 py-1 rounded-full border border-amber-400/30">
+                Official Emblem
+              </span>
+              <span class="text-[11px] font-bold text-emerald-300 flex items-center gap-1.5">
+                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span> Admissions Open
+              </span>
+            </div>
+
+            <!-- Exact Circular Logo from 1000003241_2.jpg (Cropped cleanly to circular badge) -->
+            <div class="w-60 h-60 sm:w-68 sm:h-68 mx-auto my-2 rounded-full overflow-hidden border-4 border-amber-400 bg-white animate-float shadow-[0_18px_35px_rgba(0,0,0,0.5)]">
+              <img src="1000003241_2.jpg" alt="New Multi Skills Academy Circular Emblem - Nala, Jamtara"
+                   class="w-full h-full object-cover object-center scale-[1.85]"
+                   onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');" />
+              <!-- Fallback SVG Emblem -->
+              <svg viewBox="0 0 360 360" class="hidden w-full h-full" role="img" aria-label="New Multi Skills Academy Complete Circular Emblem">
+                <circle cx="180" cy="180" r="175" fill="url(#nmsaBlueRing)" />
+                <circle cx="180" cy="180" r="164" fill="url(#nmsaGoldRing)" />
+                <circle cx="180" cy="180" r="153" fill="url(#nmsaInnerBg)" />
+                <text x="224" y="124" text-anchor="middle" font-family="Inter, sans-serif" font-weight="900" font-size="25" fill="#0F172A">NEW MULTI</text>
+                <rect x="52" y="128" width="84" height="82" rx="16" fill="url(#nmsaTextBlue)" />
+                <text x="94" y="195" text-anchor="middle" font-family="Inter, sans-serif" font-weight="900" font-size="80" fill="#FFFFFF">S</text>
+                <text x="232" y="197" text-anchor="middle" font-family="Inter, sans-serif" font-weight="900" font-size="68" fill="url(#nmsaTextBlue)">kills</text>
+                <text x="180" y="232" text-anchor="middle" font-family="Inter, sans-serif" font-weight="900" font-size="24" fill="#0F172A" letter-spacing="5">ACADEMY</text>
+                <rect x="52" y="242" width="256" height="26" rx="13" fill="#0A2463" stroke="#F59E0B" stroke-width="2.5"/>
+                <text x="180" y="259" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="12.5" fill="#FFFFFF">Skills for success, pathway to career</text>
+                <text x="180" y="283" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="14" fill="#0F172A">Nala, Jamtara</text>
+              </svg>
+            </div>
+
+            <!-- Mini NCSM Affiliation Strip inside Hero Card -->
+            <div class="mt-5 bg-white rounded-2xl p-3.5 text-slate-900 shadow-inner border border-amber-300 flex items-center justify-between gap-3">
+              <div class="flex items-center gap-3">
+                <div class="w-11 h-11 rounded-xl bg-[#630D16] text-[#FFF200] flex flex-col items-center justify-center font-black leading-none flex-shrink-0 shadow">
+                  <span class="text-xs tracking-tighter">NCSM</span>
+                  <span class="text-[8px] text-white font-semibold mt-0.5">INDIA</span>
+                </div>
+                <div>
+                  <p class="text-xs font-extrabold text-[#630D16] leading-tight">National Computer Saksharta Mission</p>
+                  <p class="text-[11px] font-semibold text-slate-600">An ISO 9001 : 2008 Certified Organization</p>
+                </div>
+              </div>
+              <i class="fa-solid fa-shield-halved text-emerald-600 text-xl"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Animated Stats Counter Bar -->
+      <div class="mt-14 grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+        <div class="glass-card rounded-2xl p-5 text-center">
+          <div class="text-2xl sm:text-4xl font-extrabold text-amber-400 counter" data-target="1200">0</div>
+          <p class="text-xs sm:text-sm font-medium text-slate-200 mt-1">Students Trained</p>
+        </div>
+        <div class="glass-card rounded-2xl p-5 text-center">
+          <div class="text-2xl sm:text-4xl font-extrabold text-sky-300 counter" data-target="25">0</div>
+          <p class="text-xs sm:text-sm font-medium text-slate-200 mt-1">Career-Oriented Courses</p>
+        </div>
+        <div class="glass-card rounded-2xl p-5 text-center">
+          <div class="text-2xl sm:text-4xl font-extrabold text-emerald-400">100%</div>
+          <p class="text-xs sm:text-sm font-medium text-slate-200 mt-1">Practical Lab Sessions</p>
+        </div>
+        <div class="glass-card rounded-2xl p-5 text-center">
+          <div class="text-2xl sm:text-4xl font-extrabold text-amber-300">ISO 9001</div>
+          <p class="text-xs sm:text-sm font-medium text-slate-200 mt-1">NCSM Certified Center</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       4. DEDICATED NCSM AFFILIATION & ACCREDITATION SECTION (BANNER ASSET 2)
+       ===================================================================== -->
+  <section id="ncsm-affiliation" class="py-16 sm:py-24 bg-white relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="inline-block bg-red-50 text-[#630D16] font-extrabold text-xs uppercase tracking-widest px-4 py-1.5 rounded-full border border-red-200 mb-3">
+          National Accreditation &amp; Affiliation
+        </span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900">
+          Authorized Study Center of <span class="text-[#630D16]">NCSM</span>
+        </h2>
+        <p class="text-slate-600 mt-3 text-base sm:text-lg">
+          Delivering nationally valid computer education and digital literacy in Nala, Jamtara under the esteemed banner of National Computer Saksharta Mission.
+        </p>
+      </div>
+
+      <!-- High-Impact Banner Card Inspired by NCSM Official Visual Identity (1000003303.png) -->
+      <div class="rounded-3xl overflow-hidden shadow-2xl border-2 border-amber-400/60 bg-gradient-to-br from-[#FFF9DB] via-[#FFF3B0] to-[#E0F2FE] relative">
+        <!-- Decorative Sky Blue Bottom Wave -->
+        <svg viewBox="0 0 1440 160" class="absolute bottom-0 left-0 w-full h-24 sm:h-32 pointer-events-none" preserveAspectRatio="none">
+          <path fill="#7DD3FC" fill-opacity="0.65" d="M0,64L80,80C160,96,320,128,480,122.7C640,117,800,75,960,64C1120,53,1280,75,1360,85.3L1440,96L1440,160L1360,160C1280,160,1120,160,960,160C800,160,640,160,480,160C320,160,160,160,80,160L0,160Z"></path>
+          <path fill="#0284C7" fill-opacity="0.85" d="M680,140C840,95,1120,70,1440,125L1440,160L680,160Z"></path>
+        </svg>
+
+        <div class="relative z-10 p-6 sm:p-10 lg:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          
+          <!-- Left: NCSM Official Swoosh Logo Recreation (7 Columns) -->
+          <div class="lg:col-span-7 flex flex-col items-center lg:items-start text-center lg:text-left">
+            <p class="font-script text-4xl sm:text-5xl text-[#630D16] mb-1">Welcome to</p>
+            
+            <!-- Crisp Vector Recreation of the NCSM Swoosh & Typography -->
+            <div class="w-full max-w-lg my-2">
+              <svg viewBox="0 0 620 225" class="w-full h-auto drop-shadow-sm" role="img" aria-label="NCSM National Computer Saksharta Mission Logo">
+                <!-- Maroon Crescent Swoosh Arc -->
+                <path d="M125,188 C25,165 -5,105 45,58 C105,4 360,-12 595,72 C380,15 135,28 76,78 C32,115 58,162 145,188 Z" fill="#630D16" />
+                
+                <!-- Registered Trademark Symbol -->
+                <circle cx="598" cy="48" r="10" fill="none" stroke="#630D16" stroke-width="2"/>
+                <text x="598" y="52" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="11" fill="#630D16">R</text>
+
+                <!-- Bold Rounded Geometric Letters: N C S M -->
+                <g fill="#630D16">
+                  <!-- N -->
+                  <path d="M105,152 L105,94 C105,74 120,64 142,64 C164,64 179,74 179,94 L179,152 L154,152 L154,96 C154,88 149,84 142,84 C135,84 130,88 130,96 L130,152 Z" />
+                  <!-- C -->
+                  <path d="M276,86 L232,86 C221,86 215,93 215,108 C215,123 221,130 232,130 L276,130 L276,152 L228,152 C202,152 189,136 189,108 C189,80 202,64 228,64 L276,64 Z" />
+                  <!-- S -->
+                  <path d="M368,85 L318,85 C312,85 309,88 309,92 C309,96 312,98 318,98 L345,98 C365,98 375,108 375,125 C375,143 363,152 341,152 L286,152 L286,131 L338,131 C345,131 349,128 349,124 C349,120 345,117 338,117 L312,117 C293,117 284,108 284,91 C284,73 295,64 316,64 L368,64 Z" />
+                  <!-- M -->
+                  <path d="M386,152 L386,94 C386,74 399,64 418,64 C430,64 439,69 445,77 C451,69 460,64 472,64 C491,64 504,74 504,94 L504,152 L480,152 L480,96 C480,88 476,84 469,84 C462,84 457,88 457,96 L457,152 L433,152 L433,96 C433,88 428,84 421,84 C414,84 410,88 410,96 L410,152 Z" />
+                </g>
+
+                <!-- Maroon Rectangular Subtitle Bar -->
+                <rect x="105" y="159" width="400" height="23" rx="3" fill="#630D16" />
+                <text x="305" y="175" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="13.5" fill="#FFFFFF" letter-spacing="0.8">NATIONAL COMPUTER SAKSHARTA MISSION</text>
+
+                <!-- ISO Certification Subtext -->
+                <text x="360" y="204" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="15.5" fill="#630D16">An ISO 9001 : 2008 Certified Organization</text>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Right: Affiliation Benefits & Verification Box (5 Columns) -->
+          <div class="lg:col-span-5 bg-white/95 backdrop-blur-md rounded-2xl p-6 sm:p-7 shadow-xl border border-slate-200 space-y-4">
+            <div class="flex items-center gap-3 border-b border-slate-100 pb-3">
+              <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-700 flex items-center justify-center text-2xl">
+                <i class="fa-solid fa-award"></i>
+              </div>
+              <div>
+                <h3 class="font-display font-extrabold text-lg text-slate-900">Why NCSM Certification Matters</h3>
+                <p class="text-xs font-semibold text-[#630D16]">Recognized &amp; Verifiable Credentials</p>
+              </div>
+            </div>
+
+            <ul class="space-y-3 text-sm text-slate-700">
+              <li class="flex items-start gap-2.5">
+                <i class="fa-solid fa-circle-check text-emerald-600 mt-1"></i>
+                <span><strong>ISO 9001:2008 Quality Standards:</strong> Standardized syllabus, structured assessments, and modern practical training.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i class="fa-solid fa-circle-check text-emerald-600 mt-1"></i>
+                <span><strong>Online Certificate Verification:</strong> Authentic diplomas and mark sheets valid for private &amp; semi-government job applications.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i class="fa-solid fa-circle-check text-emerald-600 mt-1"></i>
+                <span><strong>Local Excellence in Nala:</strong> Quality computer literacy right in Nala, Jamtara without needing to travel to metro cities.</span>
+              </li>
+            </ul>
+
+            <div class="pt-2">
+              <a href="#admission" class="w-full inline-flex items-center justify-center gap-2 bg-[#630D16] hover:bg-[#8B1522] text-white font-bold py-3 px-5 rounded-xl transition shadow-md text-sm">
+                <span>Book Free Career Counseling</span>
+                <i class="fa-solid fa-arrow-right text-amber-300"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom Navy Strip matching NCSM Banner Footer -->
+        <div class="relative z-10 bg-academy-blue text-white py-3 px-4 text-center font-extrabold text-xs sm:text-sm tracking-wide">
+          NALA, JAMTARA, JHARKHAND &nbsp;//&nbsp; Call: 
+          <a href="tel:+917461017429" class="text-amber-300 hover:underline">7461017429</a>, 
+          <a href="tel:+918116467185" class="text-amber-300 hover:underline">8116467185</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       5. INTERACTIVE COURSES CATALOG WITH FILTER TABS & SYLLABUS MODAL
+       ===================================================================== -->
+  <section id="courses" class="py-16 sm:py-24 bg-slate-100/80 border-y border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-10">
+        <span class="inline-block bg-blue-100 text-academy-blue font-extrabold text-xs uppercase tracking-widest px-4 py-1.5 rounded-full mb-3">
+          Skill Development Programs
+        </span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900">
+          Job-Oriented <span class="text-academy-bright">Computer &amp; Skill</span> Courses
+        </h2>
+        <p class="text-slate-600 mt-3 text-base sm:text-lg">
+          Choose from our comprehensive range of NCSM-certified diploma and certificate programs tailored for students, job seekers, and professionals.
+        </p>
+      </div>
+
+      <!-- Interactive Filter Pills -->
+      <div class="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 mb-10" id="course-filters">
+        <button data-filter="all" class="filter-btn active bg-academy-blue text-white font-bold text-xs sm:text-sm px-5 py-2.5 rounded-full shadow-md transition">
+          All Courses
+        </button>
+        <button data-filter="diploma" class="filter-btn bg-white text-slate-700 hover:bg-blue-50 font-bold text-xs sm:text-sm px-5 py-2.5 rounded-full border border-slate-200 transition">
+          Diploma Courses
+        </button>
+        <button data-filter="accounting" class="filter-btn bg-white text-slate-700 hover:bg-blue-50 font-bold text-xs sm:text-sm px-5 py-2.5 rounded-full border border-slate-200 transition">
+          Accounting &amp; Office
+        </button>
+        <button data-filter="certificate" class="filter-btn bg-white text-slate-700 hover:bg-blue-50 font-bold text-xs sm:text-sm px-5 py-2.5 rounded-full border border-slate-200 transition">
+          Certificate &amp; Design
+        </button>
+        <button data-filter="coding" class="filter-btn bg-white text-slate-700 hover:bg-blue-50 font-bold text-xs sm:text-sm px-5 py-2.5 rounded-full border border-slate-200 transition">
+          Web &amp; Soft Skills
+        </button>
+      </div>
+
+      <!-- Courses Grid (Populated Dynamically via JS for clean interactivity) -->
+      <div id="courses-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+        <!-- Course cards injected here -->
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       5B. CAMPUS & CONVOCATION EVENTS PHOTO GALLERY (ALL 7 UPLOADED PHOTOS)
+       ===================================================================== -->
+  <section id="gallery" class="py-16 sm:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-10">
+        <span class="inline-block bg-amber-100 text-amber-800 font-extrabold text-xs uppercase tracking-widest px-4 py-1.5 rounded-full mb-3">
+          Memorable Moments &amp; Convocation
+        </span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900">
+          Certificate Distribution <span class="text-academy-blue">cum Farewell Gallery</span>
+        </h2>
+        <p class="text-slate-600 mt-3 text-base sm:text-lg">
+          Glimpses of our grand Certificate Distribution &amp; Farewell Ceremony celebrating student achievements at New Multi Skills Academy, Nala, Jamtara.
+        </p>
+      </div>
+
+      <!-- Gallery Filter Pills -->
+      <div class="flex flex-wrap items-center justify-center gap-2.5 mb-10">
+        <button type="button" data-gallery-filter="all" class="gallery-filter-btn bg-academy-blue text-white font-bold text-xs sm:text-sm px-5 py-2.5 rounded-full shadow-md transition">
+          All Photos (<span id="gallery-count-all">8</span>)
+        </button>
+        <button type="button" data-gallery-filter="certificates" class="gallery-filter-btn bg-slate-100 text-slate-700 hover:bg-blue-50 font-bold text-xs sm:text-sm px-5 py-2.5 rounded-full transition">
+          Certificate &amp; Trophy Distribution
+        </button>
+        <button type="button" data-gallery-filter="guests" class="gallery-filter-btn bg-slate-100 text-slate-700 hover:bg-blue-50 font-bold text-xs sm:text-sm px-5 py-2.5 rounded-full transition">
+          Chief Guests &amp; Faculty
+        </button>
+        <button type="button" data-gallery-filter="group" class="gallery-filter-btn bg-slate-100 text-slate-700 hover:bg-blue-50 font-bold text-xs sm:text-sm px-5 py-2.5 rounded-full transition">
+          Students Group Memories
+        </button>
+      </div>
+
+      <!-- Responsive Photo Masonry / Grid (Populated dynamically + Admin upload support) -->
+      <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <!-- Gallery cards injected dynamically -->
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       5C. THREE DIGITAL LOGIN PORTALS (STUDENT, EMPLOYEE & ADMIN)
+       ===================================================================== -->
+  <section id="portals" class="py-16 sm:py-24 bg-gradient-to-b from-slate-100 to-blue-50/70 border-y border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="inline-block bg-blue-100 text-academy-blue font-extrabold text-xs uppercase tracking-widest px-4 py-1.5 rounded-full mb-3">
+          Digital Campus ERP
+        </span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900">
+          New Multi Skills Academy <span class="text-academy-bright">Login Portals</span>
+        </h2>
+        <p class="text-slate-600 mt-3 text-base sm:text-lg">
+          Dedicated role-based portals for Students, Faculty/Employees, and Academy Administration. Click any portal below to sign in.
+        </p>
+      </div>
+
+      <!-- Three Portal Access Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+        
+        <!-- 1. Student Login Portal Card -->
+        <div class="bg-white rounded-3xl p-7 border border-slate-200 shadow-lg hover:shadow-2xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between relative overflow-hidden">
+          <div class="absolute top-0 inset-x-0 h-2 bg-gradient-to-r from-academy-blue to-sky-500"></div>
+          <div>
+            <div class="flex items-center justify-between mb-5">
+              <div class="w-14 h-14 rounded-2xl bg-blue-100 text-academy-blue flex items-center justify-center text-2xl shadow-inner">
+                <i class="fa-solid fa-user-graduate"></i>
+              </div>
+              <span class="text-[11px] font-extrabold uppercase tracking-wider bg-blue-50 text-academy-blue px-3 py-1 rounded-full border border-blue-200">
+                Student ERP
+              </span>
+            </div>
+            <h3 class="font-display font-extrabold text-2xl text-slate-900 mb-2">Student Login</h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-5">
+              Access your NCSM enrollment profile, daily attendance record, fee payment receipts, semester exam marks, and digital certificate status.
+            </p>
+            <ul class="space-y-2 text-xs font-semibold text-slate-600 mb-6">
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-academy-bright"></i> View Marksheet &amp; Exam Grades</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-academy-bright"></i> Check Fee Installment &amp; Balance</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-academy-bright"></i> Download Study Notes &amp; Admit Card</li>
+            </ul>
+          </div>
+          <button type="button" onclick="openPortal('student')" class="w-full py-3.5 px-5 rounded-2xl bg-gradient-to-r from-academy-blue to-academy-bright hover:from-academy-royal hover:to-blue-600 text-white font-extrabold text-sm shadow-md transition flex items-center justify-center gap-2">
+            <i class="fa-solid fa-right-to-bracket"></i>
+            <span>Enter Student Portal</span>
+          </button>
+        </div>
+
+        <!-- 2. Employee / Faculty Login Portal Card -->
+        <div class="bg-white rounded-3xl p-7 border border-slate-200 shadow-lg hover:shadow-2xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between relative overflow-hidden">
+          <div class="absolute top-0 inset-x-0 h-2 bg-gradient-to-r from-emerald-600 to-teal-400"></div>
+          <div>
+            <div class="flex items-center justify-between mb-5">
+              <div class="w-14 h-14 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-2xl shadow-inner">
+                <i class="fa-solid fa-chalkboard-user"></i>
+              </div>
+              <span class="text-[11px] font-extrabold uppercase tracking-wider bg-emerald-50 text-emerald-700 px-3 py-1 rounded-full border border-emerald-200">
+                Staff &amp; Faculty
+              </span>
+            </div>
+            <h3 class="font-display font-extrabold text-2xl text-slate-900 mb-2">Employee Login</h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-5">
+              Dedicated workspace for instructors and center staff to mark daily batch attendance, upload lab assignments, and view schedules.
+            </p>
+            <ul class="space-y-2 text-xs font-semibold text-slate-600 mb-6">
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-600"></i> Mark Daily Batch Attendance</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-600"></i> Manage Theory &amp; Practical Timings</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-600"></i> View Salary Slips &amp; Leave Status</li>
+            </ul>
+          </div>
+          <button type="button" onclick="openPortal('employee')" class="w-full py-3.5 px-5 rounded-2xl bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-700 hover:to-teal-700 text-white font-extrabold text-sm shadow-md transition flex items-center justify-center gap-2">
+            <i class="fa-solid fa-right-to-bracket"></i>
+            <span>Enter Employee Portal</span>
+          </button>
+        </div>
+
+        <!-- 3. Admin Login Portal Card -->
+        <div class="bg-white rounded-3xl p-7 border border-slate-200 shadow-lg hover:shadow-2xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between relative overflow-hidden">
+          <div class="absolute top-0 inset-x-0 h-2 bg-gradient-to-r from-amber-500 to-red-600"></div>
+          <div>
+            <div class="flex items-center justify-between mb-5">
+              <div class="w-14 h-14 rounded-2xl bg-amber-100 text-amber-700 flex items-center justify-center text-2xl shadow-inner">
+                <i class="fa-solid fa-user-shield"></i>
+              </div>
+              <span class="text-[11px] font-extrabold uppercase tracking-wider bg-amber-50 text-amber-800 px-3 py-1 rounded-full border border-amber-200">
+                Center Director
+              </span>
+            </div>
+            <h3 class="font-display font-extrabold text-2xl text-slate-900 mb-2">Admin Login</h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-5">
+              Complete administrative control over student admissions, fee collection, staff records, live website notices, and event gallery photos.
+            </p>
+            <ul class="space-y-2 text-xs font-semibold text-slate-600 mb-6">
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-600"></i> Enroll Students &amp; Track Fee Revenue</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-600"></i> Publish Live Website Notice Ticker</li>
+              <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-600"></i> Add New Photos to Event Gallery</li>
+            </ul>
+          </div>
+          <button type="button" onclick="openPortal('admin')" class="w-full py-3.5 px-5 rounded-2xl bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-slate-950 font-extrabold text-sm shadow-md transition flex items-center justify-center gap-2">
+            <i class="fa-solid fa-shield-halved"></i>
+            <span>Enter Admin Portal</span>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       6. WHY CHOOSE NEW MULTI SKILLS ACADEMY
+       ===================================================================== -->
+  <section id="why-us" class="py-16 sm:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <div class="lg:col-span-5 space-y-5">
+          <span class="inline-block bg-amber-100 text-amber-800 font-extrabold text-xs uppercase tracking-widest px-4 py-1.5 rounded-full">
+            Excellence in Education
+          </span>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 leading-tight">
+            Why Students Trust <span class="text-academy-blue">New Multi Skills Academy</span>
+          </h2>
+          <p class="text-slate-600 leading-relaxed">
+            Located in the heart of Nala, Jamtara, we bridge the digital divide by combining modern computer infrastructure, dedicated mentorship, and affordable fee installments.
+          </p>
+          
+          <div class="bg-gradient-to-r from-academy-blue to-academy-royal text-white p-6 rounded-2xl shadow-lg space-y-3">
+            <div class="flex items-center gap-3">
+              <i class="fa-solid fa-headset text-3xl text-amber-400"></i>
+              <div>
+                <p class="text-xs uppercase tracking-wider text-amber-300 font-bold">Need Guidance?</p>
+                <p class="font-bold text-lg">Talk to Our Academic Counselor</p>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-3 pt-1">
+              <a href="tel:+917461017429" class="bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold text-xs px-4 py-2.5 rounded-xl transition">
+                <i class="fa-solid fa-phone mr-1"></i> 7461017429
+              </a>
+              <a href="tel:+918116467185" class="bg-white/15 hover:bg-white/25 text-white font-bold text-xs px-4 py-2.5 rounded-xl transition">
+                <i class="fa-solid fa-phone mr-1"></i> 8116467185
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6 Feature Cards -->
+        <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-5">
+          <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-academy-bright hover:shadow-lg transition">
+            <div class="w-12 h-12 rounded-xl bg-blue-100 text-academy-blue flex items-center justify-center text-xl mb-4">
+              <i class="fa-solid fa-desktop"></i>
+            </div>
+            <h3 class="font-display font-bold text-lg text-slate-900 mb-1.5">Modern Computer Lab</h3>
+            <p class="text-sm text-slate-600">Dedicated 1:1 student-to-PC ratio with high-speed internet and updated Windows, Office &amp; Tally software.</p>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-amber-500 hover:shadow-lg transition">
+            <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center text-xl mb-4">
+              <i class="fa-solid fa-certificate"></i>
+            </div>
+            <h3 class="font-display font-bold text-lg text-slate-900 mb-1.5">Valid NCSM Certificate</h3>
+            <p class="text-sm text-slate-600">Receive ISO 9001:2008 certified diplomas &amp; mark sheets recognized across India.</p>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-emerald-500 hover:shadow-lg transition">
+            <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-xl mb-4">
+              <i class="fa-solid fa-chalkboard-user"></i>
+            </div>
+            <h3 class="font-display font-bold text-lg text-slate-900 mb-1.5">Experienced Faculty</h3>
+            <p class="text-sm text-slate-600">Friendly, qualified instructors providing step-by-step bilingual (Hindi &amp; English) guidance.</p>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-sky-500 hover:shadow-lg transition">
+            <div class="w-12 h-12 rounded-xl bg-sky-100 text-sky-700 flex items-center justify-center text-xl mb-4">
+              <i class="fa-solid fa-indian-rupee-sign"></i>
+            </div>
+            <h3 class="font-display font-bold text-lg text-slate-900 mb-1.5">Affordable Easy Fees</h3>
+            <p class="text-sm text-slate-600">Budget-friendly course fees with flexible monthly installments so every student can learn.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       7. ONLINE ADMISSION & INQUIRY SECTION
+       ===================================================================== -->
+  <section id="admission" class="py-16 sm:py-24 bg-gradient-to-br from-[#06143A] via-[#0A2463] to-[#17378C] text-white relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        
+        <!-- Left Info (5 Columns) -->
+        <div class="lg:col-span-5 space-y-6">
+          <span class="inline-block bg-amber-400 text-slate-950 font-extrabold text-xs uppercase tracking-widest px-4 py-1.5 rounded-full">
+            New Batch Enrollment
+          </span>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl leading-tight">
+            Start Your Career Journey <span class="text-amber-400">Today!</span>
+          </h2>
+          <p class="text-slate-200 text-base leading-relaxed">
+            Fill out the quick admission inquiry form to reserve your seat or request a free demo class at <strong class="text-white">New Multi Skills Academy, Nala, Jamtara</strong>.
+          </p>
+
+          <div class="space-y-4 pt-2">
+            <div class="flex items-start gap-4 glass-card p-4 rounded-2xl">
+              <div class="w-10 h-10 rounded-xl bg-amber-400 text-slate-950 flex items-center justify-center font-bold flex-shrink-0">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-white text-sm">Campus Address</h4>
+                <p class="text-slate-300 text-sm">New Multi Skills Academy, Nala, Dist. Jamtara, Jharkhand</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 glass-card p-4 rounded-2xl">
+              <div class="w-10 h-10 rounded-xl bg-sky-400 text-slate-950 flex items-center justify-center font-bold flex-shrink-0">
+                <i class="fa-solid fa-clock"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-white text-sm">Batch Timings</h4>
+                <p class="text-slate-300 text-sm">Monday – Saturday: 7:00 AM to 6:00 PM (Flexible Morning &amp; Evening Batches)</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Interactive Admission Form (7 Columns) -->
+        <div class="lg:col-span-7">
+          <div class="bg-white text-slate-900 rounded-3xl p-6 sm:p-10 shadow-2xl border border-amber-300/50">
+            <h3 class="font-display font-extrabold text-2xl text-academy-blue mb-1">Online Admission &amp; Course Inquiry</h3>
+            <p class="text-sm text-slate-500 mb-6">Submit your details below or send directly via WhatsApp for instant response.</p>
+
+            <form id="admission-form" class="space-y-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="studentName" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Student Full Name *</label>
+                  <input type="text" id="studentName" required placeholder="Enter your full name"
+                    class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-academy-bright focus:ring-2 focus:ring-blue-500/20 outline-none text-sm transition" />
+                </div>
+                <div>
+                  <label for="studentPhone" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Mobile / WhatsApp Number *</label>
+                  <input type="tel" id="studentPhone" required pattern="[0-9]{10}" placeholder="10-digit mobile number"
+                    class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-academy-bright focus:ring-2 focus:ring-blue-500/20 outline-none text-sm transition" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="selectedCourse" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Select Course *</label>
+                  <select id="selectedCourse" required
+                    class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-academy-bright focus:ring-2 focus:ring-blue-500/20 outline-none text-sm bg-white transition">
+                    <option value="">-- Choose a Course --</option>
+                    <option value="ADCA (1 Year)">ADCA - Advance Diploma in Computer Applications (1 Year)</option>
+                    <option value="DCA (6 Months)">DCA - Diploma in Computer Applications (6 Months)</option>
+                    <option value="Tally Prime with GST (3 Months)">Tally Prime with GST &amp; Accounting (3 Months)</option>
+                    <option value="DTP - Desktop Publishing (3 Months)">DTP - Graphic &amp; Desktop Publishing (3 Months)</option>
+                    <option value="Certificate Course in Makeup Artistry">Certificate Course in Makeup Artistry &amp; Beautician</option>
+                    <option value="CCC - Course on Computer Concepts (3 Months)">CCC - Course on Computer Concepts (3 Months)</option>
+                    <option value="Web Design & Programming (6 Months)">Web Design &amp; Programming (6 Months)</option>
+                    <option value="Spoken English & Soft Skills (3 Months)">Spoken English &amp; Personality Development</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="qualification" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Last Qualification</label>
+                  <select id="qualification"
+                    class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-academy-bright focus:ring-2 focus:ring-blue-500/20 outline-none text-sm bg-white transition">
+                    <option value="10th / Matric">10th / Matriculation</option>
+                    <option value="12th / Intermediate">12th / Intermediate</option>
+                    <option value="Undergraduate / Graduate">Undergraduate / Graduate</option>
+                    <option value="Other">Other</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="studentMessage" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Village / Address or Query</label>
+                <textarea id="studentMessage" rows="2" placeholder="Your village/locality in Nala, Jamtara or preferred batch timing..."
+                  class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-academy-bright focus:ring-2 focus:ring-blue-500/20 outline-none text-sm transition"></textarea>
+              </div>
+
+              <div class="flex flex-col sm:flex-row gap-3 pt-2">
+                <button type="submit" class="flex-1 bg-gradient-to-r from-academy-blue to-academy-bright hover:from-academy-royal hover:to-blue-600 text-white font-extrabold py-3.5 px-6 rounded-xl shadow-lg transition flex items-center justify-center gap-2 text-sm">
+                  <i class="fa-solid fa-paper-plane text-amber-300"></i>
+                  <span>Submit Inquiry</span>
+                </button>
+                <button type="button" id="whatsapp-submit-btn" class="flex-1 bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold py-3.5 px-6 rounded-xl shadow-lg transition flex items-center justify-center gap-2 text-sm">
+                  <i class="fa-brands fa-whatsapp text-lg"></i>
+                  <span>Send via WhatsApp</span>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       8. FOOTER (POSITION 3 FOR ACADEMY LOGO + NCSM AFFILIATION LOGO)
+       ===================================================================== -->
+  <footer id="contact" class="bg-slate-950 text-slate-300 pt-16 pb-8 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-slate-800">
+        
+        <!-- Brand Column with Both Logos (5 Columns) -->
+        <div class="lg:col-span-5 space-y-5">
+          <div class="flex items-center gap-3.5">
+            <!-- Position 3: Exact Academy Circular Logo in Footer -->
+            <div class="w-16 h-16 rounded-full overflow-hidden flex-shrink-0 border-2 border-amber-400 bg-white shadow-lg">
+              <img src="1000003241_2.jpg" alt="New Multi Skills Academy Footer Logo"
+                   class="w-full h-full object-cover object-center scale-[1.85]"
+                   onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');" />
+              <svg viewBox="0 0 300 300" class="hidden w-full h-full" role="img" aria-label="New Multi Skills Academy Footer Logo">
+                <circle cx="150" cy="150" r="146" fill="url(#nmsaBlueRing)" />
+                <circle cx="150" cy="150" r="136" fill="url(#nmsaGoldRing)" />
+                <circle cx="150" cy="150" r="127" fill="url(#nmsaInnerBg)" />
+                <text x="184" y="102" text-anchor="middle" font-family="Inter, sans-serif" font-weight="900" font-size="22" fill="#0F172A">NEW MULTI</text>
+                <rect x="44" y="104" width="68" height="68" rx="14" fill="url(#nmsaTextBlue)" />
+                <text x="78" y="160" text-anchor="middle" font-family="Inter, sans-serif" font-weight="900" font-size="66" fill="#FFFFFF">S</text>
+                <text x="190" y="162" text-anchor="middle" font-family="Inter, sans-serif" font-weight="900" font-size="56" fill="url(#nmsaTextBlue)">kills</text>
+                <text x="150" y="193" text-anchor="middle" font-family="Inter, sans-serif" font-weight="900" font-size="21" fill="#0F172A" letter-spacing="4">ACADEMY</text>
+              </svg>
+            </div>
+            <div>
+              <h3 class="font-display font-extrabold text-xl text-white">NEW MULTI SKILLS ACADEMY</h3>
+              <p class="text-xs text-amber-400 font-semibold">Skills for success, pathway to career</p>
+            </div>
+          </div>
+
+          <p class="text-sm text-slate-400 leading-relaxed">
+            Empowering students of Nala, Jamtara with industry-relevant computer education, accounting, digital skills, and nationally recognized NCSM certification.
+          </p>
+
+          <!-- NCSM Affiliation Badge in Footer -->
+          <div class="inline-flex items-center gap-3 bg-slate-900 border border-slate-800 rounded-2xl p-3">
+            <div class="px-2.5 py-1.5 rounded-lg bg-[#630D16] text-[#FFF200] font-black text-xs tracking-tight">
+              NCSM
+            </div>
+            <div class="text-xs">
+              <p class="font-bold text-white">National Computer Saksharta Mission</p>
+              <p class="text-slate-400">An ISO 9001 : 2008 Certified Organization</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Links (3 Columns) -->
+        <div class="lg:col-span-3 space-y-4">
+          <h4 class="font-display font-bold text-white text-base uppercase tracking-wider">Quick Links</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#home" class="hover:text-amber-400 transition">Home</a></li>
+            <li><a href="#ncsm-affiliation" class="hover:text-amber-400 transition">About &amp; NCSM Affiliation</a></li>
+            <li><a href="#courses" class="hover:text-amber-400 transition">Popular Courses</a></li>
+            <li><a href="#why-us" class="hover:text-amber-400 transition">Why Choose Us</a></li>
+            <li><a href="#admission" class="hover:text-amber-400 transition">Online Admission</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Details (4 Columns) -->
+        <div class="lg:col-span-4 space-y-4">
+          <h4 class="font-display font-bold text-white text-base uppercase tracking-wider">Contact Us</h4>
+          <ul class="space-y-3 text-sm">
+            <li class="flex items-start gap-3">
+              <i class="fa-solid fa-location-dot text-amber-400 mt-1"></i>
+              <span>Nala, District Jamtara, Jharkhand, India</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fa-solid fa-phone text-amber-400"></i>
+              <div>
+                <a href="tel:+917461017429" class="hover:text-amber-400 font-semibold text-white">7461017429</a>
+                <span class="mx-2 text-slate-600">|</span>
+                <a href="tel:+918116467185" class="hover:text-amber-400 font-semibold text-white">8116467185</a>
+              </div>
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fa-brands fa-whatsapp text-emerald-400 text-base"></i>
+              <a href="https://wa.me/917461017429" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-400 transition">
+                Chat on WhatsApp (+91 7461017429)
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Copyright Bar -->
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <p>&copy; 2026 <strong class="text-slate-300">New Multi Skills Academy</strong>, Nala, Jamtara. All Rights Reserved.</p>
+        <p>Authorized Study Center of <strong class="text-slate-300">NCSM</strong> (An ISO 9001:2008 Certified Organization)</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       GALLERY FULL-SCREEN LIGHTBOX MODAL
+       ===================================================================== -->
+  <div id="lightbox-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/92 backdrop-blur-md p-4">
+    <button type="button" id="lightbox-close" aria-label="Close Gallery Lightbox" class="absolute top-5 right-5 w-11 h-11 rounded-full bg-white/15 hover:bg-amber-400 hover:text-slate-950 text-white flex items-center justify-center text-xl transition z-10">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+    <button type="button" id="lightbox-prev" aria-label="Previous Photo" class="absolute left-3 sm:left-6 w-11 h-11 rounded-full bg-white/15 hover:bg-amber-400 hover:text-slate-950 text-white flex items-center justify-center text-lg transition z-10">
+      <i class="fa-solid fa-chevron-left"></i>
+    </button>
+    <button type="button" id="lightbox-next" aria-label="Next Photo" class="absolute right-3 sm:right-6 w-11 h-11 rounded-full bg-white/15 hover:bg-amber-400 hover:text-slate-950 text-white flex items-center justify-center text-lg transition z-10">
+      <i class="fa-solid fa-chevron-right"></i>
+    </button>
+
+    <div class="max-w-4xl w-full flex flex-col items-center">
+      <img id="lightbox-img" src="" alt="Event Photograph" class="max-h-[75vh] w-auto rounded-2xl shadow-2xl border-2 border-amber-400/50 object-contain" />
+      <div class="mt-4 text-center text-white max-w-2xl">
+        <span id="lightbox-badge" class="inline-block bg-amber-400 text-slate-950 font-extrabold text-[11px] uppercase px-3 py-0.5 rounded-full mb-1.5">Event Highlight</span>
+        <h3 id="lightbox-title" class="font-display font-bold text-lg sm:text-xl">Photo Title</h3>
+        <p id="lightbox-desc" class="text-xs sm:text-sm text-slate-300 mt-1">Photo Description</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       UNIFIED PORTALS MODAL (STUDENT, EMPLOYEE & ADMIN LOGIN + DASHBOARDS)
+       ===================================================================== -->
+  <div id="portal-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/80 backdrop-blur-sm p-3 sm:p-5 overflow-y-auto">
+    <div class="bg-white rounded-3xl max-w-5xl w-full overflow-hidden shadow-2xl border border-slate-200 my-auto">
+      
+      <!-- Portal Top Switcher Header -->
+      <div class="bg-gradient-to-r from-[#06143A] via-[#0A2463] to-[#1E3A8A] px-5 py-4 text-white flex flex-wrap items-center justify-between gap-3 border-b border-amber-400/40">
+        <div class="flex items-center gap-3">
+          <div class="w-11 h-11 rounded-full overflow-hidden border-2 border-amber-400 bg-white flex-shrink-0">
+            <img src="1000003241_2.jpg" alt="Academy Logo" class="w-full h-full object-cover scale-[1.85]" />
+          </div>
+          <div>
+            <h3 class="font-display font-extrabold text-base sm:text-lg leading-tight">NEW MULTI SKILLS ACADEMY</h3>
+            <p class="text-[11px] text-amber-300 font-semibold">Integrated Digital Campus Portal • Nala, Jamtara</p>
+          </div>
+        </div>
+
+        <!-- Role Switch Tabs -->
+        <div class="flex items-center gap-1.5 bg-white/10 p-1 rounded-full">
+          <button type="button" onclick="switchPortalRole('student')" id="tab-student" class="portal-role-tab px-3.5 py-1.5 rounded-full text-xs font-extrabold transition">
+            <i class="fa-solid fa-user-graduate mr-1"></i> Student
+          </button>
+          <button type="button" onclick="switchPortalRole('employee')" id="tab-employee" class="portal-role-tab px-3.5 py-1.5 rounded-full text-xs font-extrabold transition">
+            <i class="fa-solid fa-chalkboard-user mr-1"></i> Employee
+          </button>
+          <button type="button" onclick="switchPortalRole('admin')" id="tab-admin" class="portal-role-tab px-3.5 py-1.5 rounded-full text-xs font-extrabold transition">
+            <i class="fa-solid fa-user-shield mr-1"></i> Admin
+          </button>
+        </div>
+
+        <button type="button" id="close-portal-btn" aria-label="Close Portal" class="w-9 h-9 rounded-full bg-white/15 hover:bg-red-500 text-white flex items-center justify-center transition">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <!-- Portal Body Container (Renders either Login Screen or Authenticated Dashboard) -->
+      <div id="portal-content-area" class="p-5 sm:p-8 max-h-[82vh] overflow-y-auto">
+        <!-- Dynamically populated by JavaScript -->
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       CUSTOM TOAST NOTIFICATION BANNER
+       ===================================================================== -->
+  <div id="toast-box" class="fixed top-24 right-5 z-50 hidden max-w-sm bg-slate-900 text-white px-5 py-4 rounded-2xl shadow-2xl border-l-4 border-amber-400 flex items-start gap-3">
+    <i class="fa-solid fa-circle-check text-emerald-400 text-xl mt-0.5"></i>
+    <div>
+      <h4 id="toast-title" class="font-bold text-sm">Success!</h4>
+      <p id="toast-message" class="text-xs text-slate-300 mt-0.5">Your inquiry has been recorded.</p>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       INTERACTIVE JAVASCRIPT LOGIC
+       ===================================================================== -->
+  <script>
+    // Course Data Repository
+    const coursesData = [
+      {
+        id: 'adca',
+        code: 'ADCA',
+        title: 'Advance Diploma in Computer Applications',
+        category: 'diploma',
+        badge: 'Most Popular • 1 Year',
+        duration: '12 Months (2 Semesters)',
+        eligibility: '10th / 12th Pass',
+        icon: 'fa-laptop-code',
+        accent: 'blue',
+        summary: 'Comprehensive 1-year career diploma covering Office Automation, Tally Prime with GST, DTP, Internet, HTML & Programming fundamentals.',
+        modules: [
+          'Computer Fundamentals, Windows 10/11 & File Management',
+          'MS Office Suite (Word, Advanced Excel, PowerPoint, Access)',
+          'Financial Accounting with Tally Prime & GST Billing',
+          'Desktop Publishing (Photoshop, CorelDRAW, PageMaker)',
+          'Internet Applications, Cyber Security & HTML Web Basics'
+        ]
+      },
+      {
+        id: 'dca',
+        code: 'DCA',
+        title: 'Diploma in Computer Applications',
+        category: 'diploma',
+        badge: '6 Months Diploma',
+        duration: '6 Months',
+        eligibility: '10th Pass & Above',
+        icon: 'fa-computer',
+        accent: 'amber',
+        summary: 'Essential 6-month diploma designed for government & private clerical jobs, data entry, and office administration.',
+        modules: [
+          'IT Fundamentals, Operating Systems & Typing Mastery',
+          'MS Word Documentation & Mail Merge',
+          'MS Excel Formulas, Charts & Data Analysis',
+          'MS PowerPoint Presentations & Internet Email Operations'
+        ]
+      },
+      {
+        id: 'tally',
+        code: 'TALLY + GST',
+        title: 'Tally Prime with GST & E-Filing',
+        category: 'accounting',
+        badge: 'Job-Ready Accounting',
+        duration: '3 Months',
+        eligibility: '10th / 12th / Commerce & Non-Commerce',
+        icon: 'fa-calculator',
+        accent: 'emerald',
+        summary: 'Master practical business accounting, inventory management, payroll, TDS/TCS, and GST return filing in Tally Prime.',
+        modules: [
+          'Company Creation, Ledger, Vouchers & Inventory Setup',
+          'Complete GST Configuration (CGST, SGST, IGST) & E-Way Bill',
+          'Bank Reconciliation, Balance Sheet & Profit/Loss Reports',
+          'Payroll Processing & Live Business Case Studies'
+        ]
+      },
+      {
+        id: 'dtp',
+        code: 'DTP',
+        title: 'Diploma in Desktop Publishing & Graphic Design',
+        category: 'certificate',
+        badge: 'Creative Design',
+        duration: '3 Months',
+        eligibility: '8th / 10th Pass & Above',
+        icon: 'fa-pen-nib',
+        accent: 'purple',
+        summary: 'Learn commercial graphic design for banners, wedding cards, logos, posters, social media posts, and print media.',
+        modules: [
+          'Adobe Photoshop: Photo Editing, Retouching & Posters',
+          'CorelDRAW: Vector Logos, Flex Banners & Visiting Cards',
+          'Adobe PageMaker & Hindi/English Typing Tools',
+          'Print Layout & Color Separation Techniques'
+        ]
+      },
+      {
+        id: 'ccc',
+        code: 'CCC',
+        title: 'Course on Computer Concepts (CCC)',
+        category: 'certificate',
+        badge: 'Govt. Exam Standard',
+        duration: '3 Months',
+        eligibility: 'Open to All Students',
+        icon: 'fa-shield-halved',
+        accent: 'sky',
+        summary: 'Build strong digital literacy skills covering LibreOffice/MS Office, digital financial tools, e-Governance, and internet safety.',
+        modules: [
+          'Introduction to Computers & GUI Operating Systems',
+          'Word Processing, Spreadsheets & Presentation Tools',
+          'Digital Financial Services (UPI, NEFT, RTGS, DigiLocker)',
+          'Online Mock Tests & Exam Preparation'
+        ]
+      },
+      {
+        id: 'web-coding',
+        code: 'WEB & CODING',
+        title: 'Web Designing, Programming & Spoken English',
+        category: 'coding',
+        badge: 'Future Tech + Soft Skills',
+        duration: '6 Months',
+        eligibility: '10th / 12th / College Students',
+        icon: 'fa-code',
+        accent: 'rose',
+        summary: 'Kickstart your software & communication career with HTML5, CSS3, JavaScript, Python basics, and Spoken English confidence.',
+        modules: [
+          'Modern Responsive Web Design (HTML5, CSS3, JavaScript)',
+          'Programming Logic with C / Python Fundamentals',
+          'Spoken English Fluency, Group Discussion & Interview Prep',
+          'Live Mini Website Project & Portfolio Building'
+        ]
+      },
+      {
+        id: 'makeup-artistry',
+        code: 'VOCATIONAL SKILL',
+        title: 'Certificate Course in Makeup Artistry & Beautician',
+        category: 'certificate',
+        badge: 'Self-Employment Skill',
+        duration: '3 Months',
+        eligibility: 'Open to All Female Candidates',
+        icon: 'fa-wand-magic-sparkles',
+        accent: 'pink',
+        summary: 'Professional hands-on training in Skin Care, Party Makeup, Bridal Makeup, HD Makeup, Self Makeup & Salon Management.',
+        modules: [
+          'Skin Care Analysis, Facial Treatments & Hygiene',
+          'Party Makeup, Bridal Makeup & HD Makeup Techniques',
+          'Self Makeup, Hair Styling & Saree Draping',
+          'Certification & Freelance / Salon Career Guidance'
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // EVENT GALLERY DATA (ALL 7 UPLOADED EVENT PHOTOS FROM NALA, JAMTARA)
+    // =========================================================================
+    let galleryPhotos = [
+      {
+        id: 1,
+        src: '1000005836.jpg',
+        category: 'guests',
+        badge: 'Guests & Dignitaries',
+        title: 'Welcome Ceremony of Honorable Guests',
+        desc: 'Welcoming chief guests with floral bouquet at the Certificate Distribution Program, New Multi Skills Academy, Nala.'
+      },
+      {
+        id: 2,
+        src: '1000005837.jpg',
+        category: 'guests',
+        badge: 'Leadership & Faculty',
+        title: 'Academy Directors & Guest Felicitation',
+        desc: 'Felicitation of respected dignitaries and faculty members during the NCSM Certificate Distribution cum Farewell Ceremony.'
+      },
+      {
+        id: 3,
+        src: '1000005840.jpg',
+        category: 'certificates',
+        badge: 'NCSM Marksheet Award',
+        title: 'NCSM Marksheet & Diploma Presentation',
+        desc: 'Presenting official NCSM (National Computer Saksharta Mission) marksheet and certificate to our successful graduate.'
+      },
+      {
+        id: 4,
+        src: '1000005841.jpg',
+        category: 'certificates',
+        badge: 'Certificate & Trophy',
+        title: 'Certificate of Completion & Memento Award',
+        desc: 'Honoring student achievement with Certificate of Completion and Excellence Memento at New Multi Skills Academy.'
+      },
+      {
+        id: 5,
+        src: '1000005838.jpg',
+        category: 'guests',
+        badge: 'Farewell Felicitation',
+        title: 'Student & Faculty Bouquet Felicitation',
+        desc: 'Warm floral welcome and appreciation moment during the Certificate Distribution cum Farewell event in Nala, Jamtara.'
+      },
+      {
+        id: 6,
+        src: '1000005839.jpg',
+        category: 'certificates',
+        badge: 'Skill Certification',
+        title: 'Vocational & Skill Course Certificate Award',
+        desc: 'Awarding Certificate of Completion to our meritorious student in front of the New Multi Skills Academy stage.'
+      },
+      {
+        id: 7,
+        src: '1000005845.jpg',
+        category: 'certificates',
+        badge: 'Excellence Memento',
+        title: 'Trophy Presentation to Meritorious Student',
+        desc: 'Chief guest presenting the Academy Trophy of Excellence to a top-performing student during the convocation ceremony.'
+      },
+      {
+        id: 8,
+        src: '1000005843.jpg',
+        category: 'group',
+        badge: 'Convocation Batch',
+        title: 'Graduating Batch & Faculty Group Photo',
+        desc: 'Memorable group photograph of our graduating students along with the Directors and Faculty of New Multi Skills Academy.'
+      }
+    ];
+
+    let currentGalleryFilter = 'all';
+    let currentLightboxIndex = 0;
+
+    function renderGallery(filter = 'all') {
+      currentGalleryFilter = filter;
+      const grid = document.getElementById('gallery-grid');
+      const countEl = document.getElementById('gallery-count-all');
+      if (countEl) countEl.textContent = galleryPhotos.length;
+
+      const items = filter === 'all'
+        ? galleryPhotos
+        : galleryPhotos.filter(p => p.category === filter);
+
+      grid.innerHTML = items.map((photo, idx) => `
+        <div onclick="openLightbox(${photo.id})"
+             class="group relative rounded-2xl overflow-hidden bg-slate-900 shadow-md hover:shadow-2xl border border-slate-200 cursor-pointer aspect-[4/3]">
+          <img src="${photo.src}" alt="${photo.title}"
+               class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-110"
+               onerror="this.src='https://placehold.co/600x450/0A2463/FACC15?text=New+Multi+Skills+Academy+Event'" />
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/25 to-transparent opacity-85 group-hover:opacity-95 transition"></div>
+          <span class="absolute top-3 left-3 bg-amber-400 text-slate-950 font-extrabold text-[10px] uppercase tracking-wider px-2.5 py-1 rounded-full shadow">
+            ${photo.badge}
+          </span>
+          <span class="absolute top-3 right-3 w-8 h-8 rounded-full bg-white/20 backdrop-blur-md text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition">
+            <i class="fa-solid fa-expand text-xs"></i>
+          </span>
+          <div class="absolute bottom-0 inset-x-0 p-4 text-white">
+            <h3 class="font-display font-bold text-sm sm:text-base leading-snug group-hover:text-amber-300 transition">
+              ${photo.title}
+            </h3>
+            <p class="text-[11px] text-slate-300 line-clamp-1 mt-0.5">${photo.desc}</p>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    document.querySelectorAll('.gallery-filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.gallery-filter-btn').forEach(b => {
+          b.classList.remove('bg-academy-blue', 'text-white', 'shadow-md');
+          b.classList.add('bg-slate-100', 'text-slate-700');
+        });
+        btn.classList.add('bg-academy-blue', 'text-white', 'shadow-md');
+        btn.classList.remove('bg-slate-100', 'text-slate-700');
+        renderGallery(btn.dataset.galleryFilter);
+      });
+    });
+
+    // Lightbox Functions
+    const lightboxModal = document.getElementById('lightbox-modal');
+    window.openLightbox = function(photoId) {
+      const idx = galleryPhotos.findIndex(p => p.id === photoId);
+      if (idx === -1) return;
+      currentLightboxIndex = idx;
+      updateLightboxView();
+      lightboxModal.classList.remove('hidden');
+      lightboxModal.classList.add('flex');
+    };
+
+    function updateLightboxView() {
+      const photo = galleryPhotos[currentLightboxIndex];
+      document.getElementById('lightbox-img').src = photo.src;
+      document.getElementById('lightbox-badge').textContent = photo.badge;
+      document.getElementById('lightbox-title').textContent = photo.title;
+      document.getElementById('lightbox-desc').textContent = photo.desc;
+    }
+
+    document.getElementById('lightbox-close').addEventListener('click', () => {
+      lightboxModal.classList.add('hidden');
+      lightboxModal.classList.remove('flex');
+    });
+    document.getElementById('lightbox-prev').addEventListener('click', () => {
+      currentLightboxIndex = (currentLightboxIndex - 1 + galleryPhotos.length) % galleryPhotos.length;
+      updateLightboxView();
+    });
+    document.getElementById('lightbox-next').addEventListener('click', () => {
+      currentLightboxIndex = (currentLightboxIndex + 1) % galleryPhotos.length;
+      updateLightboxView();
+    });
+    lightboxModal.addEventListener('click', (e) => {
+      if (e.target === lightboxModal) {
+        lightboxModal.classList.add('hidden');
+        lightboxModal.classList.remove('flex');
+      }
+    });
+
+    // =========================================================================
+    // THREE PORTALS SYSTEM: STUDENT, EMPLOYEE & ADMIN LOGIN + LIVE DASHBOARDS
+    // =========================================================================
+    const portalModal = document.getElementById('portal-modal');
+    const portalContentArea = document.getElementById('portal-content-area');
+    let activePortalRole = 'student';
+    let authenticatedUsers = {
+      student: null,
+      employee: null,
+      admin: null
+    };
+
+    // Sample ERP Database (Mutable by Admin Portal)
+    let erpStudents = [
+      { id: 'NMSA202601', name: 'Priya Kumari', course: 'ADCA (1 Year)', batch: 'Morning 08:00 AM', attendance: 92, totalFee: 6500, paidFee: 5000, grade: 'A+ (88%)', certStatus: 'NCSM Verified' },
+      { id: 'NMSA202602', name: 'Rahul Kumar Das', course: 'Tally Prime with GST', batch: 'Morning 10:00 AM', attendance: 89, totalFee: 3500, paidFee: 3500, grade: 'A (82%)', certStatus: 'Issued' },
+      { id: 'NMSA202603', name: 'Anjali Kumari', course: 'Makeup Artistry & Beautician', batch: 'Afternoon 02:00 PM', attendance: 95, totalFee: 4000, paidFee: 4000, grade: 'A+ (91%)', certStatus: 'Issued' },
+      { id: 'NMSA202604', name: 'Suman Gorai', course: 'DCA (6 Months)', batch: 'Evening 04:00 PM', attendance: 85, totalFee: 3800, paidFee: 2500, grade: 'B+ (76%)', certStatus: 'In Progress' }
+    ];
+
+    let erpEmployees = [
+      { id: 'EMP101', name: 'Rajesh Kumar Mandal', role: 'Senior Computer Instructor (ADCA & Web)', phone: '7461017429', shift: '07:30 AM – 01:30 PM', presentToday: true },
+      { id: 'EMP102', name: 'Vikash Kumar', role: 'Tally Prime & GST Faculty', phone: '8116467185', shift: '10:00 AM – 04:00 PM', presentToday: true },
+      { id: 'EMP103', name: 'Sunita Kumari', role: 'Vocational & Makeup Artistry Trainer', phone: '9835011223', shift: '01:00 PM – 05:00 PM', presentToday: true }
+    ];
+
+    window.openPortal = function(role = 'student') {
+      activePortalRole = role;
+      portalModal.classList.remove('hidden');
+      portalModal.classList.add('flex');
+      renderPortalView();
+    };
+
+    window.switchPortalRole = function(role) {
+      activePortalRole = role;
+      renderPortalView();
+    };
+
+    document.getElementById('close-portal-btn').addEventListener('click', () => {
+      portalModal.classList.add('hidden');
+      portalModal.classList.remove('flex');
+    });
+
+    function updatePortalTabsUI() {
+      ['student', 'employee', 'admin'].forEach(r => {
+        const tab = document.getElementById(`tab-${r}`);
+        if (!tab) return;
+        if (r === activePortalRole) {
+          tab.className = 'portal-role-tab px-3.5 py-1.5 rounded-full text-xs font-extrabold bg-amber-400 text-slate-950 shadow transition';
+        } else {
+          tab.className = 'portal-role-tab px-3.5 py-1.5 rounded-full text-xs font-bold text-white/80 hover:text-white transition';
+        }
+      });
+    }
+
+    function renderPortalView() {
+      updatePortalTabsUI();
+      const user = authenticatedUsers[activePortalRole];
+      if (!user) {
+        renderPortalLoginForm(activePortalRole);
+      } else if (activePortalRole === 'student') {
+        renderStudentDashboard(user);
+      } else if (activePortalRole === 'employee') {
+        renderEmployeeDashboard(user);
+      } else if (activePortalRole === 'admin') {
+        renderAdminDashboard(user);
+      }
+    }
+
+    function renderPortalLoginForm(role) {
+      const config = {
+        student: {
+          title: 'Student Portal Login',
+          subtitle: 'Sign in with your NCSM / Academy Roll Number to view attendance, fees & results.',
+          idLabel: 'Student Roll / Registration ID',
+          demoId: 'NMSA202601',
+          demoPass: 'student123',
+          badgeColor: 'bg-blue-100 text-academy-blue',
+          btnColor: 'from-academy-blue to-academy-bright text-white',
+          icon: 'fa-user-graduate'
+        },
+        employee: {
+          title: 'Employee & Faculty Login',
+          subtitle: 'Sign in with your Staff ID to mark batch attendance and manage class schedules.',
+          idLabel: 'Employee / Faculty ID',
+          demoId: 'EMP101',
+          demoPass: 'staff123',
+          badgeColor: 'bg-emerald-100 text-emerald-700',
+          btnColor: 'from-emerald-600 to-teal-600 text-white',
+          icon: 'fa-chalkboard-user'
+        },
+        admin: {
+          title: 'Admin & Director Login',
+          subtitle: 'Authorized administrative login for New Multi Skills Academy, Nala, Jamtara.',
+          idLabel: 'Administrator Username / ID',
+          demoId: 'ADMIN_NMSA',
+          demoPass: 'admin2026',
+          badgeColor: 'bg-amber-100 text-amber-800',
+          btnColor: 'from-amber-500 to-amber-600 text-slate-950',
+          icon: 'fa-user-shield'
+        }
+      }[role];
+
+      portalContentArea.innerHTML = `
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+          <!-- Left Branding Panel -->
+          <div class="md:col-span-5 bg-gradient-to-br from-slate-900 via-[#0A2463] to-[#1E3A8A] text-white rounded-3xl p-6 text-center space-y-4">
+            <div class="w-28 h-28 mx-auto rounded-full overflow-hidden border-4 border-amber-400 bg-white shadow-xl">
+              <img src="1000003241_2.jpg" alt="New Multi Skills Academy Logo" class="w-full h-full object-cover scale-[1.85]" />
+            </div>
+            <div>
+              <span class="inline-block bg-amber-400 text-slate-950 font-extrabold text-[10px] uppercase px-3 py-0.5 rounded-full">
+                NCSM Authorized Center
+              </span>
+              <h4 class="font-display font-extrabold text-xl mt-2">New Multi Skills Academy</h4>
+              <p class="text-xs text-amber-300 font-semibold">Skills for success, pathway to career</p>
+              <p class="text-[11px] text-slate-300 mt-1">Nala, Jamtara • 7461017429 | 8116467185</p>
+            </div>
+            <div class="bg-white/10 rounded-2xl p-3 text-left text-xs space-y-1 border border-white/15">
+              <p class="font-bold text-amber-300"><i class="fa-solid fa-key mr-1"></i> Quick Demo Credentials:</p>
+              <p>ID: <code class="bg-black/30 px-1.5 py-0.5 rounded text-white font-mono">${config.demoId}</code></p>
+              <p>Password: <code class="bg-black/30 px-1.5 py-0.5 rounded text-white font-mono">${config.demoPass}</code></p>
+            </div>
+          </div>
+
+          <!-- Right Login Form -->
+          <div class="md:col-span-7 space-y-5">
+            <div>
+              <span class="inline-flex items-center gap-1.5 ${config.badgeColor} font-extrabold text-xs px-3 py-1 rounded-full mb-2">
+                <i class="fa-solid ${config.icon}"></i> Secure Portal Access
+              </span>
+              <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900">${config.title}</h3>
+              <p class="text-sm text-slate-500 mt-1">${config.subtitle}</p>
+            </div>
+
+            <form id="portal-login-form" class="space-y-4">
+              <div>
+                <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">${config.idLabel}</label>
+                <input type="text" id="portal-user-id" required placeholder="e.g. ${config.demoId}"
+                  class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-academy-bright focus:ring-2 focus:ring-blue-500/20 outline-none text-sm font-semibold" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Password</label>
+                <input type="password" id="portal-user-pass" required placeholder="Enter password"
+                  class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-academy-bright focus:ring-2 focus:ring-blue-500/20 outline-none text-sm" />
+              </div>
+
+              <p id="portal-login-error" class="hidden text-xs font-bold text-red-600 bg-red-50 border border-red-200 px-3 py-2 rounded-xl"></p>
+
+              <div class="flex flex-col sm:flex-row gap-3 pt-1">
+                <button type="submit" class="flex-1 bg-gradient-to-r ${config.btnColor} font-extrabold py-3.5 px-6 rounded-xl shadow-lg transition text-sm flex items-center justify-center gap-2">
+                  <i class="fa-solid fa-lock-open"></i>
+                  <span>Sign In Now</span>
+                </button>
+                <button type="button" onclick="autoFillAndLogin('${role}')" class="px-5 py-3.5 rounded-xl border-2 border-slate-300 hover:border-academy-blue text-slate-800 font-bold text-xs sm:text-sm transition">
+                  <i class="fa-solid fa-bolt text-amber-500 mr-1"></i> Instant Demo Login
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      `;
+
+      document.getElementById('portal-login-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const enteredId = document.getElementById('portal-user-id').value.trim().toUpperCase();
+        const enteredPass = document.getElementById('portal-user-pass').value.trim();
+        handlePortalAuthentication(role, enteredId, enteredPass);
+      });
+    }
+
+    window.autoFillAndLogin = function(role) {
+      if (role === 'student') handlePortalAuthentication('student', 'NMSA202601', 'student123');
+      if (role === 'employee') handlePortalAuthentication('employee', 'EMP101', 'staff123');
+      if (role === 'admin') handlePortalAuthentication('admin', 'ADMIN_NMSA', 'admin2026');
+    };
+
+    function handlePortalAuthentication(role, id, pass) {
+      const errorEl = document.getElementById('portal-login-error');
+      if (role === 'student') {
+        const found = erpStudents.find(s => s.id.toUpperCase() === id) || (id === 'NMSA202601' ? erpStudents[0] : null);
+        if (found && pass.length >= 4) {
+          authenticatedUsers.student = found;
+          renderPortalView();
+          showToast('Student Logged In', `Welcome back, ${found.name}!`);
+          return;
+        }
+      } else if (role === 'employee') {
+        const found = erpEmployees.find(emp => emp.id.toUpperCase() === id) || (id === 'EMP101' ? erpEmployees[0] : null);
+        if (found && pass.length >= 4) {
+          authenticatedUsers.employee = found;
+          renderPortalView();
+          showToast('Employee Logged In', `Welcome, ${found.name}!`);
+          return;
+        }
+      } else if (role === 'admin') {
+        if ((id === 'ADMIN_NMSA' || id === 'ADMIN') && pass.length >= 4) {
+          authenticatedUsers.admin = { name: 'Center Director (Nala, Jamtara)', id: 'ADMIN_NMSA' };
+          renderPortalView();
+          showToast('Admin Access Granted', 'Welcome to the Academy Control Panel.');
+          return;
+        }
+      }
+      if (errorEl) {
+        errorEl.textContent = 'Invalid ID or Password. Click "Instant Demo Login" to preview the portal immediately.';
+        errorEl.classList.remove('hidden');
+      }
+    }
+
+    window.logoutPortal = function(role) {
+      authenticatedUsers[role] = null;
+      renderPortalView();
+      showToast('Logged Out', 'You have securely signed out of the portal.');
+    };
+
+    // 1. STUDENT DASHBOARD VIEW
+    function renderStudentDashboard(student) {
+      const dueFee = student.totalFee - student.paidFee;
+      portalContentArea.innerHTML = `
+        <div class="space-y-6">
+          <!-- Student Header -->
+          <div class="flex flex-wrap items-center justify-between gap-4 bg-blue-50 border border-blue-200 rounded-2xl p-5">
+            <div class="flex items-center gap-4">
+              <div class="w-14 h-14 rounded-2xl bg-academy-blue text-amber-300 flex items-center justify-center text-2xl font-black">
+                ${student.name.charAt(0)}
+              </div>
+              <div>
+                <span class="text-[11px] font-extrabold uppercase bg-academy-blue text-white px-2.5 py-0.5 rounded-full">Roll No: ${student.id}</span>
+                <h4 class="font-display font-extrabold text-xl text-slate-900 mt-1">${student.name}</h4>
+                <p class="text-xs font-semibold text-slate-600">${student.course} • Batch: ${student.batch}</p>
+              </div>
+            </div>
+            <button type="button" onclick="logoutPortal('student')" class="px-4 py-2 rounded-xl bg-red-600 hover:bg-red-700 text-white font-bold text-xs transition">
+              <i class="fa-solid fa-right-from-bracket mr-1"></i> Logout
+            </button>
+          </div>
+
+          <!-- KPI Cards -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+              <p class="text-xs text-slate-500 font-semibold">Attendance</p>
+              <p class="text-2xl font-extrabold text-emerald-600 mt-1">${student.attendance}%</p>
+              <p class="text-[11px] text-slate-400">Regular Status</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+              <p class="text-xs text-slate-500 font-semibold">Fee Paid</p>
+              <p class="text-2xl font-extrabold text-academy-blue mt-1">₹${student.paidFee}</p>
+              <p class="text-[11px] text-slate-400">Out of ₹${student.totalFee}</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+              <p class="text-xs text-slate-500 font-semibold">Balance Due</p>
+              <p class="text-2xl font-extrabold ${dueFee > 0 ? 'text-amber-600' : 'text-emerald-600'} mt-1">₹${dueFee}</p>
+              <p class="text-[11px] text-slate-400">${dueFee > 0 ? 'Next Installment' : 'Cleared'}</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+              <p class="text-xs text-slate-500 font-semibold">NCSM Grade</p>
+              <p class="text-xl font-extrabold text-purple-700 mt-1">${student.grade}</p>
+              <p class="text-[11px] text-emerald-600 font-bold">${student.certStatus}</p>
+            </div>
+          </div>
+
+          <!-- Academic & Certificate Details -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+            <div class="border border-slate-200 rounded-2xl p-5 space-y-3">
+              <h5 class="font-display font-bold text-base text-slate-900"><i class="fa-solid fa-file-lines text-academy-bright mr-2"></i>NCSM Semester Marksheet Summary</h5>
+              <div class="space-y-2 text-xs">
+                <div class="flex justify-between py-1.5 border-b border-slate-100"><span>Module 1: IT Fundamentals &amp; OS</span><span class="font-bold text-slate-900">90 / 100</span></div>
+                <div class="flex justify-between py-1.5 border-b border-slate-100"><span>Module 2: Office Automation &amp; Tally GST</span><span class="font-bold text-slate-900">87 / 100</span></div>
+                <div class="flex justify-between py-1.5 border-b border-slate-100"><span>Module 3: Practical Lab &amp; Viva-Voce</span><span class="font-bold text-slate-900">88 / 100</span></div>
+              </div>
+              <button type="button" onclick="showToast('Receipt Downloaded', 'NCSM Fee & Provisional Marksheet summary saved.')" class="w-full py-2.5 rounded-xl bg-academy-blue text-white font-bold text-xs hover:bg-academy-bright transition">
+                <i class="fa-solid fa-download mr-1"></i> Download Provisional Fee &amp; Grade Slip
+              </button>
+            </div>
+
+            <div class="border border-slate-200 rounded-2xl p-5 space-y-3 bg-amber-50/40">
+              <h5 class="font-display font-bold text-base text-slate-900"><i class="fa-solid fa-certificate text-amber-600 mr-2"></i>NCSM Certificate Verification</h5>
+              <p class="text-xs text-slate-600 leading-relaxed">
+                Your enrollment is registered under <strong>National Computer Saksharta Mission (ISO 9001:2008)</strong> at Study Center <strong>Nala, Jamtara</strong>.
+              </p>
+              <div class="bg-white p-3 rounded-xl border border-amber-200 text-xs space-y-1">
+                <p><strong>Registration No:</strong> NCSM/JH/JMT/${student.id}</p>
+                <p><strong>Center Contact:</strong> 7461017429 | 8116467185</p>
+                <p><strong>Status:</strong> <span class="text-emerald-600 font-extrabold">Active &amp; Verified</span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // 2. EMPLOYEE / FACULTY DASHBOARD VIEW
+    function renderEmployeeDashboard(emp) {
+      portalContentArea.innerHTML = `
+        <div class="space-y-6">
+          <div class="flex flex-wrap items-center justify-between gap-4 bg-emerald-50 border border-emerald-200 rounded-2xl p-5">
+            <div>
+              <span class="text-[11px] font-extrabold uppercase bg-emerald-700 text-white px-2.5 py-0.5 rounded-full">Staff ID: ${emp.id}</span>
+              <h4 class="font-display font-extrabold text-xl text-slate-900 mt-1">${emp.name}</h4>
+              <p class="text-xs font-semibold text-slate-600">${emp.role} • Shift: ${emp.shift}</p>
+            </div>
+            <button type="button" onclick="logoutPortal('employee')" class="px-4 py-2 rounded-xl bg-red-600 hover:bg-red-700 text-white font-bold text-xs transition">
+              <i class="fa-solid fa-right-from-bracket mr-1"></i> Logout
+            </button>
+          </div>
+
+          <!-- Daily Student Attendance Marker -->
+          <div class="border border-slate-200 rounded-2xl p-5">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+              <h5 class="font-display font-bold text-base text-slate-900">
+                <i class="fa-solid fa-clipboard-user text-emerald-600 mr-2"></i>Mark Today's Batch Attendance
+              </h5>
+              <span class="text-xs font-bold text-slate-500">Study Center: Nala, Jamtara</span>
+            </div>
+
+            <div class="overflow-x-auto">
+              <table class="w-full text-left text-xs">
+                <thead class="bg-slate-100 text-slate-700 uppercase">
+                  <tr>
+                    <th class="p-3 rounded-l-xl">Roll No</th>
+                    <th class="p-3">Student Name</th>
+                    <th class="p-3">Course</th>
+                    <th class="p-3">Batch</th>
+                    <th class="p-3 rounded-r-xl text-right">Today's Status</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-100">
+                  ${erpStudents.map((st, i) => `
+                    <tr>
+                      <td class="p-3 font-bold text-academy-blue">${st.id}</td>
+                      <td class="p-3 font-semibold text-slate-900">${st.name}</td>
+                      <td class="p-3 text-slate-600">${st.course}</td>
+                      <td class="p-3 text-slate-500">${st.batch}</td>
+                      <td class="p-3 text-right">
+                        <label class="inline-flex items-center gap-2 cursor-pointer">
+                          <input type="checkbox" checked class="w-4 h-4 accent-emerald-600 rounded" />
+                          <span class="font-bold text-emerald-700">Present</span>
+                        </label>
+                      </td>
+                    </tr>
+                  `).join('')}
+                </tbody>
+              </table>
+            </div>
+
+            <div class="mt-4 flex justify-end">
+              <button type="button" onclick="showToast('Attendance Saved', 'Today\'s batch attendance has been synced to the NCSM center register.')" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs px-5 py-2.5 rounded-xl shadow transition">
+                <i class="fa-solid fa-check-double mr-1"></i> Submit Today's Attendance
+              </button>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // 3. ADMIN / DIRECTOR DASHBOARD VIEW (CAN ADD STUDENTS, NOTICES & GALLERY PHOTOS)
+    function renderAdminDashboard(admin) {
+      const totalRevenue = erpStudents.reduce((acc, s) => acc + s.paidFee, 0);
+      portalContentArea.innerHTML = `
+        <div class="space-y-6">
+          <!-- Admin Header -->
+          <div class="flex flex-wrap items-center justify-between gap-4 bg-amber-50 border border-amber-300 rounded-2xl p-5">
+            <div>
+              <span class="text-[11px] font-extrabold uppercase bg-amber-500 text-slate-950 px-2.5 py-0.5 rounded-full">Admin Control Panel</span>
+              <h4 class="font-display font-extrabold text-xl text-slate-900 mt-1">${admin.name}</h4>
+              <p class="text-xs font-semibold text-slate-600">Full Access: Student Admissions, Notice Ticker &amp; Event Gallery</p>
+            </div>
+            <button type="button" onclick="logoutPortal('admin')" class="px-4 py-2 rounded-xl bg-red-600 hover:bg-red-700 text-white font-bold text-xs transition">
+              <i class="fa-solid fa-right-from-bracket mr-1"></i> Logout
+            </button>
+          </div>
+
+          <!-- Center Overview Stats -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+            <div class="p-4 rounded-2xl bg-blue-50 border border-blue-200">
+              <p class="text-xs font-bold text-academy-blue">Active Students</p>
+              <p class="text-2xl font-extrabold text-slate-900 mt-1">${erpStudents.length}</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-emerald-50 border border-emerald-200">
+              <p class="text-xs font-bold text-emerald-700">Faculty &amp; Staff</p>
+              <p class="text-2xl font-extrabold text-slate-900 mt-1">${erpEmployees.length}</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-amber-50 border border-amber-200">
+              <p class="text-xs font-bold text-amber-800">Fees Collected</p>
+              <p class="text-2xl font-extrabold text-slate-900 mt-1">₹${totalRevenue.toLocaleString()}</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-purple-50 border border-purple-200">
+              <p class="text-xs font-bold text-purple-700">Gallery Photos</p>
+              <p class="text-2xl font-extrabold text-slate-900 mt-1">${galleryPhotos.length}</p>
+            </div>
+          </div>
+
+          <!-- Admin Tools Grid: Live Notice Update + Add Student + Add Gallery Photo -->
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            
+            <!-- Tool A: Update Live Website Notice Bar -->
+            <div class="border border-slate-200 rounded-2xl p-5 space-y-3">
+              <h5 class="font-display font-bold text-base text-slate-900"><i class="fa-solid fa-bullhorn text-amber-600 mr-2"></i>Update Live Website Notice Ticker</h5>
+              <input type="text" id="admin-notice-input" value="${document.getElementById('live-notice-text').textContent.trim()}"
+                class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs font-medium" />
+              <button type="button" onclick="adminUpdateNotice()" class="bg-academy-blue hover:bg-academy-bright text-white font-bold text-xs px-4 py-2.5 rounded-xl transition">
+                Publish Live Notice
+              </button>
+            </div>
+
+            <!-- Tool B: Add Photo Directly to Website Event Gallery -->
+            <div class="border border-slate-200 rounded-2xl p-5 space-y-3">
+              <h5 class="font-display font-bold text-base text-slate-900"><i class="fa-solid fa-images text-emerald-600 mr-2"></i>Add Photo to Event Gallery</h5>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                <input type="text" id="admin-photo-title" placeholder="Event Photo Title" class="px-3 py-2 rounded-xl border border-slate-300 text-xs" />
+                <select id="admin-photo-cat" class="px-3 py-2 rounded-xl border border-slate-300 text-xs bg-white">
+                  <option value="certificates">Certificate &amp; Trophy</option>
+                  <option value="guests">Chief Guests &amp; Faculty</option>
+                  <option value="group">Group Memories</option>
+                </select>
+              </div>
+              <input type="file" id="admin-photo-file" accept="image/*" class="block w-full text-xs text-slate-600 file:mr-3 file:py-1.5 file:px-3 file:rounded-lg file:border-0 file:text-xs file:font-bold file:bg-amber-100 file:text-amber-800 hover:file:bg-amber-200" />
+              <button type="button" onclick="adminAddGalleryPhoto()" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs px-4 py-2.5 rounded-xl transition">
+                Upload &amp; Add to Gallery
+              </button>
+            </div>
+          </div>
+
+          <!-- Tool C: Quick New Student Admission Entry -->
+          <div class="border border-slate-200 rounded-2xl p-5 space-y-4">
+            <h5 class="font-display font-bold text-base text-slate-900"><i class="fa-solid fa-user-plus text-academy-bright mr-2"></i>Register New Student Admission</h5>
+            <div class="grid grid-cols-1 sm:grid-cols-4 gap-3">
+              <input type="text" id="admin-st-name" placeholder="Student Full Name" class="px-3 py-2.5 rounded-xl border border-slate-300 text-xs" />
+              <input type="text" id="admin-st-course" placeholder="Course (e.g. ADCA)" class="px-3 py-2.5 rounded-xl border border-slate-300 text-xs" />
+              <input type="number" id="admin-st-paid" placeholder="Fee Paid (₹)" class="px-3 py-2.5 rounded-xl border border-slate-300 text-xs" />
+              <button type="button" onclick="adminAddStudent()" class="bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-xs px-4 py-2.5 rounded-xl transition">
+                + Add Student
+              </button>
+            </div>
+
+            <div class="overflow-x-auto">
+              <table class="w-full text-left text-xs">
+                <thead class="bg-slate-100 text-slate-700 uppercase">
+                  <tr>
+                    <th class="p-2.5 rounded-l-lg">Roll ID</th>
+                    <th class="p-2.5">Name</th>
+                    <th class="p-2.5">Course</th>
+                    <th class="p-2.5">Fee Paid</th>
+                    <th class="p-2.5 rounded-r-lg">Status</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-100">
+                  ${erpStudents.map(s => `
+                    <tr>
+                      <td class="p-2.5 font-bold text-academy-blue">${s.id}</td>
+                      <td class="p-2.5 font-semibold">${s.name}</td>
+                      <td class="p-2.5">${s.course}</td>
+                      <td class="p-2.5 font-bold text-emerald-700">₹${s.paidFee}</td>
+                      <td class="p-2.5"><span class="bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-full text-[10px] font-bold">${s.certStatus}</span></td>
+                    </tr>
+                  `).join('')}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    window.adminUpdateNotice = function() {
+      const val = document.getElementById('admin-notice-input').value.trim();
+      if (!val) return;
+      document.getElementById('live-notice-text').textContent = val;
+      showToast('Notice Published', 'The live website notice banner has been updated.');
+    };
+
+    window.adminAddStudent = function() {
+      const name = document.getElementById('admin-st-name').value.trim();
+      const course = document.getElementById('admin-st-course').value.trim() || 'ADCA (1 Year)';
+      const paid = parseInt(document.getElementById('admin-st-paid').value, 10) || 1500;
+      if (!name) {
+        showToast('Missing Name', 'Please enter the student name first.');
+        return;
+      }
+      const newId = `NMSA20260${erpStudents.length + 1}`;
+      erpStudents.unshift({
+        id: newId,
+        name,
+        course,
+        batch: 'Morning 09:00 AM',
+        attendance: 100,
+        totalFee: 6500,
+        paidFee: paid,
+        grade: 'Enrolled',
+        certStatus: 'Registered'
+      });
+      renderPortalView();
+      showToast('Student Enrolled', `${name} added with Roll No ${newId}.`);
+    };
+
+    window.adminAddGalleryPhoto = function() {
+      const title = document.getElementById('admin-photo-title').value.trim() || 'Academy Special Event';
+      const category = document.getElementById('admin-photo-cat').value;
+      const fileInput = document.getElementById('admin-photo-file');
+      const file = fileInput && fileInput.files && fileInput.files[0];
+
+      const addPhotoToGallery = (imgSrc) => {
+        galleryPhotos.unshift({
+          id: Date.now(),
+          src: imgSrc,
+          category,
+          badge: 'New Upload',
+          title,
+          desc: 'Uploaded via Admin Portal • New Multi Skills Academy, Nala, Jamtara.'
+        });
+        renderGallery(currentGalleryFilter);
+        renderPortalView();
+        showToast('Gallery Updated', `"${title}" is now live in the Events Gallery!`);
+      };
+
+      if (file) {
+        const reader = new FileReader();
+        reader.onload = (ev) => addPhotoToGallery(ev.target.result);
+        reader.readAsDataURL(file);
+      } else {
+        addPhotoToGallery('1000005843.jpg');
+      }
+    };
+
+    // Render Courses Grid
+    const coursesGrid = document.getElementById('courses-grid');
+    function renderCourses(filter = 'all') {
+      const filtered = filter === 'all'
+        ? coursesData
+        : coursesData.filter(c => c.category === filter);
+
+      coursesGrid.innerHTML = filtered.map(course => `
+        <article class="bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/90 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="inline-flex items-center gap-1.5 bg-blue-50 text-academy-blue font-extrabold text-xs px-3 py-1 rounded-full">
+                <i class="fa-solid ${course.icon}"></i> ${course.code}
+              </span>
+              <span class="text-[11px] font-bold bg-amber-100 text-amber-800 px-2.5 py-1 rounded-full">
+                ${course.badge}
+              </span>
+            </div>
+
+            <h3 class="font-display font-extrabold text-xl text-slate-900 group-hover:text-academy-bright transition mb-2">
+              ${course.title}
+            </h3>
+
+            <p class="text-sm text-slate-600 leading-relaxed mb-5">
+              ${course.summary}
+            </p>
+          </div>
+
+          <div class="pt-4 border-t border-slate-100 space-y-4">
+            <div class="flex items-center justify-between text-xs font-semibold text-slate-500">
+              <span><i class="fa-regular fa-clock text-academy-bright mr-1"></i> ${course.duration}</span>
+              <span><i class="fa-solid fa-user-graduate text-amber-600 mr-1"></i> ${course.eligibility}</span>
+            </div>
+
+            <div class="flex items-center gap-2.5">
+              <button type="button" onclick="openCourseModal('${course.id}')"
+                class="flex-1 py-2.5 px-3 rounded-xl border border-slate-300 hover:border-academy-blue text-slate-700 hover:text-academy-blue font-bold text-xs transition">
+                View Syllabus
+              </button>
+              <button type="button" onclick="selectCourseForAdmission('${course.title}')"
+                class="flex-1 py-2.5 px-3 rounded-xl bg-academy-blue hover:bg-academy-bright text-white font-bold text-xs shadow transition">
+                Inquire Now
+              </button>
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    // Filter Buttons Event Listeners
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => {
+          b.classList.remove('bg-academy-blue', 'text-white', 'shadow-md');
+          b.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+        });
+        btn.classList.add('bg-academy-blue', 'text-white', 'shadow-md');
+        btn.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+        renderCourses(btn.dataset.filter);
+      });
+    });
+
+    // Course Syllabus Modal Logic
+    const modal = document.getElementById('course-modal');
+    let activeModalCourseTitle = '';
+
+    window.openCourseModal = function(courseId) {
+      const course = coursesData.find(c => c.id === courseId);
+      if (!course) return;
+      activeModalCourseTitle = course.title;
+      document.getElementById('modal-badge').textContent = `${course.code} • NCSM Certified`;
+      document.getElementById('modal-title').textContent = course.title;
+      document.getElementById('modal-meta').textContent = `Duration: ${course.duration}  |  Eligibility: ${course.eligibility}`;
+      document.getElementById('modal-modules').innerHTML = course.modules.map(m => `
+        <li class="flex items-start gap-2.5">
+          <i class="fa-solid fa-check-circle text-emerald-600 mt-1"></i>
+          <span>${m}</span>
+        </li>
+      `).join('');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    };
+
+    function closeCourseModal() {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    document.getElementById('close-modal-btn').addEventListener('click', closeCourseModal);
+    document.getElementById('modal-close-secondary').addEventListener('click', closeCourseModal);
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeCourseModal();
+    });
+
+    document.getElementById('modal-enroll-btn').addEventListener('click', () => {
+      closeCourseModal();
+      selectCourseForAdmission(activeModalCourseTitle);
+    });
+
+    // Smooth Scroll to Admission & Pre-select Course
+    window.selectCourseForAdmission = function(courseTitle) {
+      const selectEl = document.getElementById('selectedCourse');
+      for (let i = 0; i < selectEl.options.length; i++) {
+        if (selectEl.options[i].value.toLowerCase().includes(courseTitle.split(' ')[0].toLowerCase())) {
+          selectEl.selectedIndex = i;
+          break;
+        }
+      }
+      document.getElementById('admission').scrollIntoView({ behavior: 'smooth' });
+      document.getElementById('studentName').focus();
+    };
+
+    // Toast Helper
+    function showToast(title, message) {
+      const toast = document.getElementById('toast-box');
+      document.getElementById('toast-title').textContent = title;
+      document.getElementById('toast-message').textContent = message;
+      toast.classList.remove('hidden');
+      setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 4500);
+    }
+
+    // Admission Form Submission & WhatsApp Integration
+    const admissionForm = document.getElementById('admission-form');
+    admissionForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('studentName').value.trim();
+      const course = document.getElementById('selectedCourse').value;
+      showToast(
+        'Admission Inquiry Received!',
+        `Thank you ${name}! Our Nala, Jamtara counselor will call you shortly regarding ${course}.`
+      );
+      admissionForm.reset();
+    });
+
+    document.getElementById('whatsapp-submit-btn').addEventListener('click', () => {
+      const name = document.getElementById('studentName').value.trim() || 'Student';
+      const phone = document.getElementById('studentPhone').value.trim() || 'Not provided';
+      const course = document.getElementById('selectedCourse').value || 'Computer Course';
+      const msg = document.getElementById('studentMessage').value.trim();
+
+      const text = encodeURIComponent(
+        `Hello New Multi Skills Academy (Nala, Jamtara),\n` +
+        `I want to inquire about Admission:\n` +
+        `• Name: ${name}\n` +
+        `• Mobile: ${phone}\n` +
+        `• Course: ${course}\n` +
+        (msg ? `• Note: ${msg}` : '')
+      );
+      window.open(`https://wa.me/917461017429?text=${text}`, '_blank', 'noopener,noreferrer');
+    });
+
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // Subtle 3D Tilt Effect on Hero Logo Card
+    const tiltCard = document.getElementById('hero-tilt-card');
+    if (tiltCard) {
+      tiltCard.addEventListener('mousemove', (e) => {
+        const rect = tiltCard.getBoundingClientRect();
+        const x = (e.clientX - rect.left) / rect.width - 0.5;
+        const y = (e.clientY - rect.top) / rect.height - 0.5;
+        tiltCard.style.transform = `perspective(900px) rotateY(${x * 10}deg) rotateX(${-y * 10}deg)`;
+      });
+      tiltCard.addEventListener('mouseleave', () => {
+        tiltCard.style.transform = 'perspective(900px) rotateY(0deg) rotateX(0deg)';
+      });
+    }
+
+    // Animated Counters on Load
+    window.addEventListener('DOMContentLoaded', () => {
+      renderCourses('all');
+      renderGallery('all');
+      document.querySelectorAll('.counter').forEach(counter => {
+        const target = +counter.getAttribute('data-target');
+        const step = Math.max(1, Math.ceil(target / 50));
+        let current = 0;
+        const timer = setInterval(() => {
+          current += step;
+          if (current >= target) {
+            counter.textContent = target + '+';
+            clearInterval(timer);
+          } else {
+            counter.textContent = current;
+          }
+        }, 30);
+      });
+    });
+  </script>
+</body>
+</html>
